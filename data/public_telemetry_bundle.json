@@ -9,7 +9,7 @@
     "active_tier": "argon+carbon+hydrogen",
     "llm_ready": true,
     "local_daemon_online": true,
-    "last_cycle_iso": "2026-12-14T17:16:39.925581+00:00",
+    "last_cycle_iso": "2026-12-14T17:20:43.698270+00:00",
     "cycle_count": 179,
     "memory_facts_count": 200,
     "studied_urls_count": 179
@@ -447,21 +447,29 @@
   "heartbeat": {
     "version": "35.0",
     "pid": 10076,
-    "ts": 1797268599.925581,
-    "iso": "2026-12-14T17:16:39.925581+00:00",
+    "ts": 1797268843.6982708,
+    "iso": "2026-12-14T17:20:43.698270+00:00",
     "tg_offset": 129582909,
     "status": "online"
   },
   "board": {
     "version": 1,
     "cards": {
+      "seo-auto-1797268514": {
+        "id": "seo-auto-1797268514",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-14T17:15:14Z"
+      },
       "seo-auto-1797236726": {
         "id": "seo-auto-1797236726",
         "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
         "project": "SEO-Автопилот (35 скиллов)",
         "owner": "agent_seo",
-        "status": "in_progress",
-        "updated": "2026-12-14T08:25:26Z"
+        "status": "done",
+        "updated": "2026-12-14T17:15:14Z"
       },
       "seo-auto-1797117598": {
         "id": "seo-auto-1797117598",
@@ -567,21 +575,13 @@
         "status": "done",
         "updated": "2026-12-05T20:10:47Z"
       },
-      "seo-auto-1796441210": {
-        "id": "seo-auto-1796441210",
-        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
-        "project": "SEO-Автопилот (35 скиллов)",
-        "owner": "agent_seo",
-        "status": "done",
-        "updated": "2026-12-05T13:15:20Z"
-      },
       "domain:Virtual Office HQ (Primary RU)": {
         "id": "domain:Virtual Office HQ (Primary RU)",
         "title": "Virtual Office HQ (Primary RU): SEO 0/100 (HTTP ERR)",
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-14T08:27:12Z"
+        "updated": "2026-12-14T17:19:13Z"
       },
       "domain:Virtual Office HQ (EN)": {
         "id": "domain:Virtual Office HQ (EN)",
@@ -589,7 +589,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-14T08:27:12Z"
+        "updated": "2026-12-14T17:19:13Z"
       },
       "domain:Open V3 AI Store Builder": {
         "id": "domain:Open V3 AI Store Builder",
@@ -597,7 +597,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-14T08:27:12Z"
+        "updated": "2026-12-14T17:19:13Z"
       },
       "domain:Virtual Office Mirror (UnitySpirit)": {
         "id": "domain:Virtual Office Mirror (UnitySpirit)",
@@ -605,15 +605,15 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-14T08:27:12Z"
+        "updated": "2026-12-14T17:19:13Z"
       },
       "domain:Alberta Business Hub": {
         "id": "domain:Alberta Business Hub",
-        "title": "Alberta Business Hub: SEO 0/100 (HTTP ERR)",
+        "title": "Alberta Business Hub: SEO 100/100 (HTTP 200)",
         "project": "Домены & GEO",
         "owner": "agent_seo",
-        "status": "in_progress",
-        "updated": "2026-12-14T08:27:12Z"
+        "status": "done",
+        "updated": "2026-12-14T17:19:13Z"
       },
       "domain:Global Plus Tech": {
         "id": "domain:Global Plus Tech",
@@ -621,15 +621,15 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-14T08:27:12Z"
+        "updated": "2026-12-14T17:19:13Z"
       },
       "domain:Unity Spirit Partners": {
         "id": "domain:Unity Spirit Partners",
-        "title": "Unity Spirit Partners: SEO 0/100 (HTTP ERR)",
+        "title": "Unity Spirit Partners: SEO 100/100 (HTTP 200)",
         "project": "Домены & GEO",
         "owner": "agent_seo",
-        "status": "in_progress",
-        "updated": "2026-12-14T08:27:12Z"
+        "status": "done",
+        "updated": "2026-12-14T17:19:13Z"
       },
       "domain:GlobalAI Studio (Render)": {
         "id": "domain:GlobalAI Studio (Render)",
@@ -637,7 +637,783 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-14T08:27:12Z"
+        "updated": "2026-12-14T17:19:13Z"
+      },
+      "CARD-9002": {
+        "id": "CARD-9002",
+        "title": "🤖 Создать бота в @BotFather для Mini App #1",
+        "project": "12 IT Продуктов (Короче Капитан)",
+        "owner": "agent_store",
+        "status": "in_progress",
+        "updated": "2026-10-22 08:18:48"
+      },
+      "CARD-9003": {
+        "id": "CARD-9003",
+        "title": "✉️ Отправить 10 КП директорам (Урал)",
+        "project": "Дима Верхняя Синичиха Алапаевск",
+        "owner": "agent_traffic",
+        "status": "in_progress",
+        "updated": "2026-10-22 08:18:48"
+      },
+      "CARD-9004": {
+        "id": "CARD-9004",
+        "title": "💬 WhatsApp 5 контактам в Лас-Терренас",
+        "project": "Белый Доминикана",
+        "owner": "agent_research",
+        "status": "in_progress",
+        "updated": "2026-10-22 08:18:48"
+      },
+      "CARD-9005": {
+        "id": "CARD-9005",
+        "title": "💳 Ключи ЮKassa/Prodamus для трипваера 490 ₽",
+        "project": "Alberta",
+        "owner": "agent_research",
+        "status": "in_progress",
+        "updated": "2026-10-22 08:18:48"
+      },
+      "CARD-9006": {
+        "id": "CARD-9006",
+        "title": "🎬 Проверить Filmtools со смартфона (с Светланой)",
+        "project": "GlobalFilms (Filmtools)",
+        "owner": "agent_apps",
+        "status": "in_progress",
+        "updated": "2026-10-22 08:18:48"
+      },
+      "CARD-70": {
+        "id": "CARD-70",
+        "title": "TIM: https://youtube.com/shorts/dLGjXxAUvyg?is=E7S7KgIwREXT3BGY",
+        "project": "Входящие_Офис",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-74": {
+        "id": "CARD-74",
+        "title": "TIM: https://www.ixbt.com/news/2026/11/15/brauzer-no-ne-dlia-liudei-cloudflare-otkryla-isxodnyi-kod-kitesurf-brauzera-dlia-ii-agen",
+        "project": "Главный Штаб",
+        "owner": "agent_cloud",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-84": {
+        "id": "CARD-84",
+        "title": "TIM: [Тим] Как нам применить дипсик для нашей системы подключить харнес найди что ты до этого изучал по дипсику когда я ставил",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 09:04:17"
+      },
+      "CARD-102": {
+        "id": "CARD-102",
+        "title": "TIM: [Тим] https://www.instagram.com/reel/DfUoq06IRm9/?fqnt=MWZwOWQ4YnFhem13NA==\n\nStudy and tell me how to make this work myse",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 09:04:17"
+      },
+      "CARD-103": {
+        "id": "CARD-103",
+        "title": "TIM: [Тим] https://www.instagram.com/reel/DcbbTdxyhbs/?knvt=MWN6NjJ0eGY2ZGVnbg==",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-25 10:53:32"
+      },
+      "CARD-123": {
+        "id": "CARD-123",
+        "title": "TIM: [Аршак] git config --global url.\"https://[СКРЫТЫЙ_GITHUB_TOKEN]@github.com/\".insteadOf \"https://github.co",
+        "project": "Татьяна tentorium.ru",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 06:42:58"
+      },
+      "CARD-47": {
+        "id": "CARD-47",
+        "title": "RESEARCH_MORE: Быстрые клиенты и идеи монетизации для Alberta",
+        "project": "Alberta",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-67": {
+        "id": "CARD-67",
+        "title": "TIM: [Тим] Use notebooklm to research a platform to start dropshiping business in 65 seconds",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-71": {
+        "id": "CARD-71",
+        "title": "TIM: https://toonbee.ai/g-special?campaignid=24055309917&adgroupid=201682384747&adid=831011988388&gad_source=2&gad_campaignid=2405",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-77": {
+        "id": "CARD-77",
+        "title": "TIM: [Тим] https://www.instagram.com/reel/DfQWuxWTUul/?mdxt=eW13cG53YnZmMjN5",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-107": {
+        "id": "CARD-107",
+        "title": "TIM: [Тим] This is my version of my phone find a folder Unity Inc project in folder amneziavpn setup for beeline",
+        "project": "Unity Inc",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-25 10:51:18"
+      },
+      "CARD-109": {
+        "id": "CARD-109",
+        "title": "TIM: [Тим] https://www.facebook.com/share/v/1F4wSz7Fqo/",
+        "project": "Ghost Ghetto Child (Музыка)",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 09:04:17"
+      },
+      "CARD-9001": {
+        "id": "CARD-9001",
+        "title": "🔑 Сменить GitHub-токен (старый был в открытом виде в скриптах; теперь вынесен в .office_secrets.json, но его надо перевыпустить)",
+        "project": "Виртуальный Офис",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 18:18:06"
+      },
+      "CARD-128": {
+        "id": "CARD-128",
+        "title": "TIM: [Аршак] какая нахер татьяна?  я тебе сказал Сделай эту админку для Альберты отдельно на github pages на гите, api ключ от к",
+        "project": "Alberta",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 16:25:12"
+      },
+      "CARD-127": {
+        "id": "CARD-127",
+        "title": "DIRECTOR_ДИРЕКТОР АЛЬБЕРТЫ: Выполнение шага #1 (Alberta)",
+        "project": "Alberta",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-26 07:13:29"
+      },
+      "CARD-126": {
+        "id": "CARD-126",
+        "title": "TIM: [Аршак] Хватит мозги мне ебать! изучи репы, которые я тебе сказал",
+        "project": "Личный Офис: @mshlomon",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 09:04:17"
+      },
+      "CARD-125": {
+        "id": "CARD-125",
+        "title": "TIM: [Тим] https://www.facebook.com/share/v/1C2KGFxLE1/",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 08:25:48"
+      },
+      "CARD-129": {
+        "id": "CARD-129",
+        "title": "TIM: [Аршак] ещё эти скиллы себе добавь\n1. Список проверенных мной скраперов.\nЛучше всего работают 2gis и яндекс.\n\n- 2gis: https",
+        "project": "Alberta",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 16:29:53"
+      },
+      "CARD-130": {
+        "id": "CARD-130",
+        "title": "TIM: [Тим] https://www.facebook.com/share/v/19sbi5mvuC/",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-27 02:46:50"
+      },
+      "CARD-131": {
+        "id": "CARD-131",
+        "title": "TIM: [Директор Альберты] Фото 1 исходник, а фото 2 референс.\n\n[Вложение сохранено в Офис: 01_Необработанное/media/tg_810_photo.jpg",
+        "project": "Alberta",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-27 01:11:44"
+      },
+      "CARD-132": {
+        "id": "CARD-132",
+        "title": "TIM: [Директор Альберты]",
+        "project": "Alberta",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-27 01:13:08"
+      },
+      "CARD-134": {
+        "id": "CARD-134",
+        "title": "TIM: [Директор Альберты]",
+        "project": "Alberta",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-27 01:21:47"
+      },
+      "CARD-133": {
+        "id": "CARD-133",
+        "title": "TIM: [Директор Альберты]",
+        "project": "Alberta",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-27 01:21:14"
+      },
+      "CARD-135": {
+        "id": "CARD-135",
+        "title": "TIM: [Тим] Установи 7 free github repos for us",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-27 12:22:23"
+      },
+      "CARD-136": {
+        "id": "CARD-136",
+        "title": "TIM: [Тим] Найди Syntex.ai",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-27 20:45:08"
+      },
+      "CARD-140": {
+        "id": "CARD-140",
+        "title": "https://univerus.ai/lp/dohodnye-sajty/start?gcpc=e5a65&utm_source=youtube.in-stream&utm_medium=dohodnye-sajty&utm_campaign=uniai_2",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-139": {
+        "id": "CARD-139",
+        "title": "https://youtube.com/shorts/ELsXhePjBxI?is=owO7SftLb1t-keGE graphics is the same as we use obsidian what's the difference?",
+        "project": "AI Skills & Nobel Stabilization",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-138": {
+        "id": "CARD-138",
+        "title": "https://info.fisherinvestments.com/en-ca/campaigns/dgri/1m?PC=FACCCAEA99&CC=0FKX&fbclid=IwdGRjcAVKEihleHRuA2FlbQEwAHBkb2YFYWRpZAAA",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 09:04:17"
+      },
+      "CARD-137": {
+        "id": "CARD-137",
+        "title": "TIM: [Тим] Изучи все задачи которые здесь ставили и спланируй создай себе список понимания что стоит тебе делать в первую очер",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-27 20:48:34"
+      },
+      "CARD-141": {
+        "id": "CARD-141",
+        "title": "https://pivexfunded.com/dynamic?prc_id=1204&utm_source=google&utm_medium=cpc&utm_campaign=24389595055&utm_adgroupid=204103486929&u",
+        "project": "Костя",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 09:04:17"
+      },
+      "CARD-142": {
+        "id": "CARD-142",
+        "title": "https://go.thoughtspot.com/analyst-report-gartner-predicts-intelligent-applications.html?utm_source=google&utm_medium=cpc&utm_camp",
+        "project": "Thought/Мысль",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-10-25 16:56:21"
+      },
+      "CARD-143": {
+        "id": "CARD-143",
+        "title": "https://www.abacum.ai/?utm_feeditemid=&utm_device=m&utm_term=&utm_source=google&utm_medium=paid-search&utm_campaign=PPC+%7C+Search",
+        "project": "12 IT Продуктов (Короче Капитан)",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-144": {
+        "id": "CARD-144",
+        "title": "TIM: [Директор Альберты] Пусть девушка с 1 фото будет полностью одета в одежду как на 2 фото и обувь, сумка и аксессуары точно как",
+        "project": "Alberta",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-01 09:45:26"
+      },
+      "CARD-145": {
+        "id": "CARD-145",
+        "title": "CREATE_FOLDER: СтадиБук",
+        "project": "СтадиБук",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-10-25 18:27:13"
+      },
+      "CARD-146": {
+        "id": "CARD-146",
+        "title": "https://delvi.tech/?gad_source=2&gad_campaignid=23878973489 изучи проект научись сделай такой проект прибыльным для меня!",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-149": {
+        "id": "CARD-149",
+        "title": "TIM: [Тим] Изучи и применить эти знания нам в систему после изучения\n\n[Привязанная ссылка для выполнения]: https://www.threads",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-02 12:09:24"
+      },
+      "CARD-148": {
+        "id": "CARD-148",
+        "title": "TIM: [Директор Альберты] Сделай так, чтобы весь текст был виден",
+        "project": "Alberta",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-02 10:04:25"
+      },
+      "CARD-147": {
+        "id": "CARD-147",
+        "title": "TIM: [Тим] DeepSeek Harness: установка на Windows, macOS и Linux, подключение моделей и расход токенов / Хабр https://habr.com",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-02 09:55:30"
+      },
+      "CARD-155": {
+        "id": "CARD-155",
+        "title": "TIM: [Тим] Создать собственный канал с новостями из этого канала и других каналов про новости в ИИ и их применение анализ ново",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-03 08:08:06"
+      },
+      "CARD-154": {
+        "id": "CARD-154",
+        "title": "TIM: [Тим] Изучи и сделай это для нас.\n\n[Привязанная ссылка для выполнения]: https://youtube.com/shorts/zBjv4LE_XwI?si=PWyTQcN",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-03 08:03:34"
+      },
+      "CARD-153": {
+        "id": "CARD-153",
+        "title": "TIM: [Тим] ?\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/BAayhFVCDp",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-02 12:25:12"
+      },
+      "CARD-152": {
+        "id": "CARD-152",
+        "title": "TIM: [Тим] Что мне стоит изучить вместе с тобой их этой информации обучения\n\n[Привязанная ссылка для выполнения]: https://www.",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-02 21:59:32"
+      },
+      "CARD-151": {
+        "id": "CARD-151",
+        "title": "TIM: [Тим] Изучить и применить\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/BAag3ctXZl",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-02 12:25:42"
+      },
+      "CARD-150": {
+        "id": "CARD-150",
+        "title": "TIM: [Тим] Примени нам в систему после изучения\n\n[Привязанная ссылка для выполнения]: https://www.threads.com/share/_8Q0D16iF",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-02 22:00:27"
+      },
+      "CARD-156": {
+        "id": "CARD-156",
+        "title": "TIM: [Тим] Изучи что это ?\n\n[Привязанная ссылка для выполнения]: https://macos-beta.telegram.org/dictator/#fast",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-03 08:29:16"
+      },
+      "CARD-157": {
+        "id": "CARD-157",
+        "title": "TIM: [Тим] Сделай изучение с сео и пойми как они работают\n\n[Привязанная ссылка для выполнения]: https://www.snowflake.com/en/l",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-03 08:32:21"
+      },
+      "CARD-158": {
+        "id": "CARD-158",
+        "title": "TIM: [Тим] Как нам на это заработать создавая собственную систему нарнесс\n\n[Привязанная ссылка для выполнения]: https://www.th",
+        "project": "Главный Штаб",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-04 22:23:56"
+      },
+      "CARD-159": {
+        "id": "CARD-159",
+        "title": "TIM: [Тим] https://youtube.com/shorts/vspBGjmYeE0?si=nwgsPMHuZZPl6v4j",
+        "project": "Личный Офис: @true1team",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-04 01:54:00"
+      },
+      "CARD-160": {
+        "id": "CARD-160",
+        "title": "TIM: [Тим] Разбери как это работает и создай контент план из нового топового тренда который мы можем монитизировать с помощью",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-04 12:23:06"
+      },
+      "CARD-161": {
+        "id": "CARD-161",
+        "title": "TIM: [Тим] Connect this plugins to our system\n\n[Привязанная ссылка для выполнения]: https://youtube.com/shorts/bdsml_qo05k?si=",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-04 13:18:28"
+      },
+      "CARD-162": {
+        "id": "CARD-162",
+        "title": "TIM: [Тим] What about klingai? What you say about it\n\n[Привязанная ссылка для выполнения]: https://youtube.com/shorts/bdsml_qo",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-04 16:56:20"
+      },
+      "CARD-163": {
+        "id": "CARD-163",
+        "title": "TIM: [Тим] 💘 Reel Ai — ᴦᴇнᴇᴩᴀция ʙидᴇᴏ и ɸᴏᴛᴏ ᴨᴩяʍᴏ ʙ Tᴇlᴇgrᴀʍ\n\nЗᴀᴦᴩужᴀᴇɯь ɸᴏᴛᴏ → ʙыбиᴩᴀᴇɯь ᴩᴇжиʍ иᴧи ᴨиɯᴇɯь ᴄʙᴏй ᴄцᴇнᴀᴩий → ᴨ",
+        "project": "Traffic",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-12-04 16:56:40"
+      },
+      "CARD-165": {
+        "id": "CARD-165",
+        "title": "GUEST_LEAD_QUIZ: B2B AI-Решения & Цифровые Директора",
+        "project": "Лиды_Гости",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-10-31 06:01:59"
+      },
+      "CARD-164": {
+        "id": "CARD-164",
+        "title": "AUTH_SYNC: Быстрая заявка REQ-063613 (@maxprofitwork / @maxprofitwork)",
+        "project": "Входящие_Офис",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-10-31 06:02:45"
+      },
+      "CARD-166": {
+        "id": "CARD-166",
+        "title": "TIM: Отправь Алеберте @aliashirani в телеграм ей напоминание о её папке и что продолжить",
+        "project": "Входящие_Офис",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 05:57:04"
+      },
+      "CARD-167": {
+        "id": "CARD-167",
+        "title": "TIM: Изучи состояние папки «Личный Офис: @true1team», оцени быстрый путь к деньгам и сформируй план действий отделов",
+        "project": "Личный Офис: @true1team",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 18:18:06"
+      },
+      "CARD-26": {
+        "id": "CARD-26",
+        "title": "TIM: https://www.altahq.com/lp/alta-brand-short?utm_term=&utm_campaign=PPG+DemandGen_UK+USA_Tests&utm_source=adwords&utm_medium=pp",
+        "project": "Входящие_Офис",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 12:16:59"
+      },
+      "CARD-25": {
+        "id": "CARD-25",
+        "title": "TIM: https://profitroom.com/solutions/individual-hotels/?utm_source=google&utm_medium=cpc&utm_campaign=24240220289_{campaignname}&",
+        "project": "Входящие_Офис",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-02 12:07:47"
+      },
+      "CARD-24": {
+        "id": "CARD-24",
+        "title": "Сгенерировать структуру Навигатора Telegram-канала и 5 готовых экспертных постов для Global Plus без воды",
+        "project": "Unity Inc",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 12:23:19"
+      },
+      "CARD-23": {
+        "id": "CARD-23",
+        "title": "TIM: Тим, собери MVP связку из задач #147 и #157: воронка Бесплатный AI-Магазин / TMA за 15 минут с CPA-монетизацией и подпиской P",
+        "project": "Входящие_Офис",
+        "owner": "agent_store",
+        "status": "done",
+        "updated": "2026-11-02 12:26:23"
+      },
+      "CARD-22": {
+        "id": "CARD-22",
+        "title": "GUEST_LEAD: Помоги с навигацией: куда перейти в первую очередь?",
+        "project": "Лиды_Гости",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-02 12:28:10"
+      },
+      "CARD-21": {
+        "id": "CARD-21",
+        "title": "GUEST_LEAD: Помоги с навигацией: куда перейти в первую очередь?",
+        "project": "Лиды_Гости",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-02 12:29:38"
+      },
+      "CARD-20": {
+        "id": "CARD-20",
+        "title": "TIM: Вайбкодер — предложи быстрый Micro-SaaS или Telegram-бот для Личный Офис: @true1team",
+        "project": "Личный Офис: @true1team",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 12:30:45"
+      },
+      "CARD-19": {
+        "id": "CARD-19",
+        "title": "https://space.gnssacademy.com/spacecareerweek26-yt/?utm_source=google&utm_medium=paid&utm_campaign=SCW26_GOOGLE_T1_NORD_DG-FRIO&ut",
+        "project": "Unity Inc",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-17 21:12:23"
+      },
+      "CARD-18": {
+        "id": "CARD-18",
+        "title": "TIM: Разбей текущую цель проекта на 3 простых действия на ближайшие 30 минут",
+        "project": "Дима Верхняя Синичиха Алапаевск",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 12:33:54"
+      },
+      "CARD-17": {
+        "id": "CARD-17",
+        "title": "https://space.gnssacademy.com/spacecareerweek26-yt/?utm_source=google&utm_medium=paid&utm_campaign=SCW26_GOOGLE_T1_NORD_DG-FRIO&ut",
+        "project": "Unity Inc",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 09:04:17"
+      },
+      "CARD-16": {
+        "id": "CARD-16",
+        "title": "/expert",
+        "project": "Личный Офис: @true1team",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 12:37:02"
+      },
+      "CARD-15": {
+        "id": "CARD-15",
+        "title": "TIM: Упакуй продающий 1-страничный оффер B2B AI-Аудита Unity Inc / Global Plus по модели JoinTECH и список первых 10 компаний для ",
+        "project": "Unity Inc",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 12:38:26"
+      },
+      "CARD-14": {
+        "id": "CARD-14",
+        "title": "GUEST_LEAD: Покажи отчёт о проделанной работе и статус задач",
+        "project": "Лиды_Гости",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-02 12:41:16"
+      },
+      "CARD-13": {
+        "id": "CARD-13",
+        "title": "TIM: Финализируй структуру PDF лид-магнита, 9 промптов VEO 3.1 и сценарий Telegram-бота квалификации лидов для Alberta",
+        "project": "Alberta",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-02 12:43:12"
+      },
+      "CARD-12": {
+        "id": "CARD-12",
+        "title": "TIM: Собери план запуска и монетизации воронки Alberta Shirani на эту неделю",
+        "project": "Alberta",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-02 12:45:53"
+      },
+      "CARD-11": {
+        "id": "CARD-11",
+        "title": "TIM: Составь исполнительный план монетизации и первых шагов по проекту Фермы контента",
+        "project": "Unity Inc",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 12:48:56"
+      },
+      "CARD-10": {
+        "id": "CARD-10",
+        "title": "RESEARCH_MORE: Фермы контента рынок конкуренты кейсы монетизации 2026",
+        "project": "Unity Inc",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 12:50:54"
+      },
+      "CARD-9": {
+        "id": "CARD-9",
+        "title": "NEW_MEMBER_PROJECT: Проект компании по интересу: Фермы контента",
+        "project": "Unity Inc",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 12:57:55"
+      },
+      "CARD-8": {
+        "id": "CARD-8",
+        "title": "AUTH_SYNC: Быстрая заявка REQ-382737 (@globalplusteam / @globalplusteam)",
+        "project": "Unity Inc",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-02 13:03:58"
+      },
+      "CARD-7": {
+        "id": "CARD-7",
+        "title": "GUEST_LEAD_QUIZ: Разработка Telegram Mini Apps & IT-Продукты",
+        "project": "Лиды_Гости",
+        "owner": "agent_store",
+        "status": "done",
+        "updated": "2026-11-02 13:10:15"
+      },
+      "CARD-6": {
+        "id": "CARD-6",
+        "title": "AUTH_SYNC: Быстрая заявка REQ-015916 (@codeplz / @codeplz)",
+        "project": "Входящие_Офис",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 13:15:33"
+      },
+      "CARD-5": {
+        "id": "CARD-5",
+        "title": "AUTH_SYNC: Быстрая заявка REQ-388120 (Alberta / Alberta)",
+        "project": "Alberta",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-02 13:21:15"
+      },
+      "CARD-4": {
+        "id": "CARD-4",
+        "title": "GUEST_LEAD_QUIZ: AI-Маркетинг & Pay-on-Results Воронки",
+        "project": "Traffic",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-02 13:27:45"
+      },
+      "CARD-3": {
+        "id": "CARD-3",
+        "title": "AUTH_SYNC: Быстрая заявка REQ-652931 (@adevargos / @adevargos)",
+        "project": "Входящие_Офис",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 13:33:39"
+      },
+      "CARD-2": {
+        "id": "CARD-2",
+        "title": "GUEST_LEAD_QUIZ: Разработка Telegram Mini Apps & IT-Продукты",
+        "project": "Лиды_Гости",
+        "owner": "agent_store",
+        "status": "done",
+        "updated": "2026-11-02 13:39:05"
+      },
+      "CARD-1": {
+        "id": "CARD-1",
+        "title": "AUTH_SYNC: Быстрая заявка REQ-610711 (Plus / @gmail)",
+        "project": "Входящие_Офис",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-02 13:40:19"
+      },
+      "CARD-169": {
+        "id": "CARD-169",
+        "title": "TIM: Поручи стратегу (Личный Офис: @true1team): Найди всё работу которую мы делали для Татьяны tentorium.ru",
+        "project": "Татьяна tentorium.ru",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-03 11:54:18"
+      },
+      "CARD-168": {
+        "id": "CARD-168",
+        "title": "TIM: Найди все что мы делали для tentorium.ru Татьяна",
+        "project": "Входящие_Офис",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-03 11:57:29"
+      },
+      "CARD-31": {
+        "id": "CARD-31",
+        "title": "AUTH_SYNC: Быстрая заявка REQ-657806 (@tatianaknyazeva777 / @tatianaknyazeva777)",
+        "project": "Входящие_Офис",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-03 15:45:07"
+      },
+      "CARD-30": {
+        "id": "CARD-30",
+        "title": "AUTH_SYNC: Быстрая заявка REQ-506276 (Tatianaknyazeva777 / Tatianaknyazeva777)",
+        "project": "Входящие_Офис",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-03 15:52:11"
+      },
+      "CARD-170": {
+        "id": "CARD-170",
+        "title": "Изучи тренды по книгам самым продающие в интернете для массового создания каждый день по новой книге и продажи размещение этих кни",
+        "project": "12 IT Продуктов (Короче Капитан)",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-26 09:04:17"
+      },
+      "CARD-34": {
+        "id": "CARD-34",
+        "title": "Собрать архитектуру Telegram-бота и воронки подписки для Alberta Shirani на 1 000 000 ₽",
+        "project": "Alberta",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-03 23:54:38"
+      },
+      "CARD-33": {
+        "id": "CARD-33",
+        "title": "TIM: Изучи состояние папки «Личный Офис: @aliashirani», оцени быстрый путь к деньгам и сформируй план действий отделов",
+        "project": "Alberta",
+        "owner": "agent_research",
+        "status": "done",
+        "updated": "2026-11-03 23:58:37"
+      },
+      "CARD-36": {
+        "id": "CARD-36",
+        "title": "Сформировать контент-план и оффер закрытого клуба Alberta Shirani",
+        "project": "Alberta",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-04 00:04:50"
+      },
+      "CARD-35": {
+        "id": "CARD-35",
+        "title": "Собрать архитектуру Telegram-бота и воронки подписки для Alberta Shirani на 1 000 000 ₽",
+        "project": "Alberta",
+        "owner": "agent_traffic",
+        "status": "done",
+        "updated": "2026-11-04 00:07:53"
+      },
+      "CARD-171": {
+        "id": "CARD-171",
+        "title": "Собрал полностью локального голосового ассистента без облаков и подписок. Выкладываю в open source / Habr https://share.google/R7A",
+        "project": "AltaHQ_AI_Calling",
+        "owner": "agent_cloud",
+        "status": "done",
+        "updated": "2026-11-26 09:04:17"
       }
     }
   },
