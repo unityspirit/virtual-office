@@ -1,0 +1,645 @@
+{
+  "ok": true,
+  "telemetry": {
+    "version": "35.0",
+    "status": "online_24_7",
+    "orchestrator_mode": "Antigravity 2.31 (Local HQ + Cloud 24/7 Hybrid)",
+    "model_engine": "gemini-3.5-flash-lite / PromptMaster + Self-Learning KB",
+    "provider": "gemini",
+    "active_tier": "argon+carbon+hydrogen",
+    "llm_ready": true,
+    "local_daemon_online": true,
+    "last_cycle_iso": "2026-12-14T17:16:39.925581+00:00",
+    "cycle_count": 179,
+    "memory_facts_count": 200,
+    "studied_urls_count": 179
+  },
+  "memory": {
+    "version": "35.0",
+    "updated_at": "2026-12-14T17:15:24Z",
+    "cycle_count": 9,
+    "learned_facts": [
+      {
+        "topic": "Futurepedia AI Category: Research ( 328 )",
+        "insight": "Curated AI Tools Stack",
+        "source": "https://www.futurepedia.io/ai-tools/research-assistant",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Futurepedia AI Category: Show all AI Productivity Tools ( 610 )",
+        "insight": "Curated AI Tools Stack",
+        "source": "https://www.futurepedia.io/ai-tools/productivity",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "SoloRiff",
+        "insight": "AI sales agent: finds customers, runs demos, closes deals Discussion | Link",
+        "source": "https://www.producthunt.com/products/soloriff",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Tappla",
+        "insight": "Your own TV apps from the video you already have Discussion | Link",
+        "source": "https://www.producthunt.com/products/tappla",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Pocket Clear",
+        "insight": "The 5-second expense tracker Discussion | Link",
+        "source": "https://www.producthunt.com/products/pocket-clear-2",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "SidePulse",
+        "insight": "Your AI agents’ status, glowing in your MacBook’s SD slot Discussion | Link",
+        "source": "https://www.producthunt.com/products/sidepulse",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "PdfMaker",
+        "insight": "Turn HTML and CSS into print-ready CMYK PDF/X files Discussion | Link",
+        "source": "https://www.producthunt.com/products/pdfmaker",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Echoes",
+        "insight": "Call anyone, in any language, in a voice like yours Discussion | Link",
+        "source": "https://www.producthunt.com/products/echoes-4",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "GPT-6.3 Astra",
+        "insight": "OpenAI's new flagship that sees, hears and works for hours Discussion | Link",
+        "source": "https://www.producthunt.com/products/openai",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "insight": "Hugging Face Blog",
+        "source": "https://huggingface.co/blog/training-swarms-part-2",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "insight": "Hugging Face Blog",
+        "source": "https://huggingface.co/blog/hf-s3ream",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "The Open Data Behind Nemotron Models",
+        "insight": "Hugging Face Blog",
+        "source": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Training the next Olmo with Google Cloud TPUs",
+        "insight": "Hugging Face Blog",
+        "source": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Phonon TTS now speaks 15 languages",
+        "insight": "Hugging Face Blog",
+        "source": "https://huggingface.co/blog/phonon-15-languages",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Accelerating Color’s beta development with open models",
+        "insight": "Hugging Face Blog",
+        "source": "https://huggingface.co/blog/color-speech",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "What the Old Internet Was and Why It Was Better",
+        "insight": "Article URL: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html Comments URL: https://news.ycombinator.com/item?id=50864711 Points: 40 # Comments: 30",
+        "source": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Show HN: Building a Peer to Peer \"Internet\"",
+        "insight": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 60 # Comments: 31",
+        "source": "https://github.com/plainprince/pwb",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Search smuggling: AI rigs its research to prove its point",
+        "insight": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 368 # Comments: 113",
+        "source": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "GPT-6.3 Astra",
+        "insight": "GPT-6.3 Astra from OpenAI is now in Higgsfield Supercomputer: a flagship model for large projects, with direct video and audio understanding.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#gpt-6-3-astra",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Draft Mode is now a quality option in Seedance 2.5",
+        "insight": "Draft Mode is now built into Seedance 2.5 on Higgsfield: pick 480p Draft in the Quality setting to test an idea, then upscale the draft you like to 1080p.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#seedance-2-5-draft-quality",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Musical Cards",
+        "insight": "Musical Cards on Higgsfield: a cartoon video card with an original song about someone close to you, 20 to 120 seconds, in genres from swing to K-pop.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#musical-cards",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "FLUX 3.1 Video",
+        "insight": "FLUX 3.1 Video from Black Forest Labs is now on Higgsfield: 5 to 20 second clips with sound, up to 4K, from text, a start frame, or up to 8 references.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#flux-3-1-video",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Nano Banana 3",
+        "insight": "Nano Banana 3 from Google is now on Higgsfield: images up to 8K, a Thinking setting, web and image search, transparent backgrounds, and SVG output.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#nano-banana-3",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Prompt Battle",
+        "insight": "Prompt Battle on Higgsfield Arena: write a prompt, two models make a video each, and voters pick. $500,000 across 93 places. Closes December 16, 2026.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#prompt-battle",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "Happy Wan and Happy Wan Prime",
+        "insight": "Happy Wan and Happy Wan Prime from Alibaba are now on Higgsfield: video up to 45 seconds at 1080p with native sound, up to 70 references, and four modes.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#happy-wan-happy-wan-prime",
+        "ts": "2026-12-12"
+      },
+      {
+        "topic": "[Traffic] http://t.me/border_rubot?startapp=c_poizon_do_dveri я хочу чтоб ты сделал нам такой магази",
+        "insight": "http://t.me/border_rubot?startapp=c_poizon_do_dveri я хочу чтоб ты сделал нам такой магазин изучи проработай и сделай для нас такой сервис который мы назовем vlasloves: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Globa",
+        "source": "self_learning",
+        "ts": "2026-12-05T15:26:08Z"
+      },
+      {
+        "topic": "[Alberta] Неточный тест голоса, проанализируй ещё и сделай его таким же как на моём аудио.",
+        "insight": "Неточный тест голоса, проанализируй ещё и сделай его таким же как на моём аудио.: Альберта, я зафиксировал фото вложение (`tg_8646_photo.jpg`), но само аудиосообщение или звуковой файл пока не дошли в текстовом потоке. Чтобы синтезировать и",
+        "source": "self_learning",
+        "ts": "2026-12-05T16:21:26Z"
+      },
+      {
+        "topic": "[Alberta] [Голосовое/аудио сообщение — расшифровка]: Прикрепляю аудио-голосовое с моим голосом-этало",
+        "insight": "Пользователь прикрепил аудио-эталон для задачи #166, чтобы настроить точный голос для генерации голосовых практик в боте.: Альберта, звуковой файл или голосовое сообщение физически не прикрепились к этому текстовому запросу. Система видит т",
+        "source": "self_learning",
+        "ts": "2026-12-05T16:41:12Z"
+      },
+      {
+        "topic": "[Alberta] [Голосовое/аудио сообщение — расшифровка]: **Расшифровка:** Вот тест моего голоса, эталона",
+        "insight": "Директор понял, что пользователь приложил новый аудиоэталон голоса и хочет использовать его для аудиопрактик в боте Альберт Один Бот в рамках прошлой задачи.: Альберта, в этот текстовый поток аудиофайл физически не передался (пришла только ",
+        "source": "self_learning",
+        "ts": "2026-12-05T16:47:22Z"
+      },
+      {
+        "topic": "[Alberta] [Голосовое/аудио сообщение — расшифровка]: Это аудиоэталон голоса: текст Практик уже есть ",
+        "insight": "[Голосовое/аудио сообщение — расшифровка]: Это аудиоэталон голоса: текст Практик уже есть в боте Альберта 1бот. Пользователь сообщает, что аудиоэталон с текстом \"Практик\" уже загру: Альберта, звуковой файл или голосовое сообщение всё ещё не",
+        "source": "self_learning",
+        "ts": "2026-12-05T16:59:09Z"
+      },
+      {
+        "topic": "[Traffic] Как это работает как они это делаю проанализируй разберись и скажи мне — контекст: http://",
+        "insight": "Как это работает как они это делаю проанализируй разберись и скажи мне: 👑 **Ответ Директора «Тим»** · Папка: `Traffic` · Задача `#165` Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group. Разбираю твой запр",
+        "source": "self_learning",
+        "ts": "2026-12-05T21:10:22Z"
+      },
+      {
+        "topic": "[Traffic] 💖 ОБНОВЛЁННЫЙ БОТ, который находит интим фотки и видео девушек из переписок ВКОНТАКТЕ, INS",
+        "insight": "Изучить присланный рекламный бот для поиска медиаконтента, проанализировать механику работы и подготовить исследование для нового сервиса.: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traf",
+        "source": "self_learning",
+        "ts": "2026-12-05T21:10:53Z"
+      },
+      {
+        "topic": "[Traffic] Чат, картинки, видео и звук в одном аккаунте. Тарифы от бесплатного до Бизнес. https://t.m",
+        "insight": "Чат, картинки, видео и звук в одном аккаунте. Тарифы от бесплатного до Бизнес. https://t.me/office24llm_bot: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*, Задача #168). Смотрю на п",
+        "source": "self_learning",
+        "ts": "2026-12-05T22:14:26Z"
+      },
+      {
+        "topic": "[Traffic] Давай сделаем тоже самый бот мы похожее делали найди что мы делали — контекст: Чат, картин",
+        "insight": "Тим понял, что нужно найти похожий бот, который мы делали ранее, и реализовать аналогичный функционал для текущей задачи.: 👑 **Ответ Директора «Тим»** · Папка: `Traffic` · Задача `#168` · `gemini/gemini-3.5-flash-lite` Приветствую, `@true1t",
+        "source": "self_learning",
+        "ts": "2026-12-05T22:15:01Z"
+      },
+      {
+        "topic": "[Traffic] Obsidian для исполнительного директора: площадки, поручения и решения в одном хранилище / ",
+        "insight": "Obsidian для исполнительного директора: площадки, поручения и решения в одном хранилище / Хабр https://share.google/oPWFv3wvvE9cqcpFJ: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*,",
+        "source": "self_learning",
+        "ts": "2026-12-06T10:39:32Z"
+      },
+      {
+        "topic": "[Traffic] Сделай нам такую систему разберись как у нас работает",
+        "insight": "Сделай нам такую систему разберись как у нас работает: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Global Spirit Group (Контур: *Traffic*, Задача #170). Разбираю твой запрос **«Сделай нам такую систему разберись как у ",
+        "source": "self_learning",
+        "ts": "2026-12-06T10:40:11Z"
+      },
+      {
+        "topic": "[Alberta] Используй этот голос для всех ацдиопрактик в курсах и в боте @alberta1bot — контекст: [Гол",
+        "insight": "Директор понял, что нужно использовать текущий аудиоэталон для всех аудиопрактик в курсах и боте @alberta1bot в рамках задачи #166.: Альберта, понял тебя. Чтобы настроить идеально точный голос по твоему эталону со слова «Практик», мне нужен",
+        "source": "self_learning",
+        "ts": "2026-12-07T18:12:17Z"
+      },
+      {
+        "topic": "[Alberta] --- [05.12.2026 2:54] Vlaslove: Что запускаем первым шагом прямо сейчас? 1. Внедрить на ht",
+        "insight": "--- [05.12.2026 2:54] Vlaslove: Что запускаем первым шагом прямо сейчас? 1. Внедрить на https://globalai-studio.onrender.com агентские страницы /pricing.md + /llms.txt (как у Higgsfield) и применить S: Shlomo (@MShlomoN), приветствую! На св",
+        "source": "self_learning",
+        "ts": "2026-12-08T23:41:51Z"
+      },
+      {
+        "topic": "[Alberta] давай делай! — контекст: --- [05.12.2026 2:54] Vlaslove: Что запускаем первым шагом прямо ",
+        "insight": "Директор понял, что нужно продолжить выполнение текущей задачи по проекту Alberta и приступить к реализации первого шага.: Shlomo (@MShlomoN), приветствую! На связи Аршак, твой Личный ИИ-Директор. По ссылке `https://globalai-studio.onrender",
+        "source": "self_learning",
+        "ts": "2026-12-10T12:11:46Z"
+      },
+      {
+        "topic": "[Traffic] Тест задачи",
+        "insight": "Урок: использовать PromptMaster для автозапуска",
+        "source": "self_learning",
+        "ts": "2026-12-14T10:36:37Z"
+      }
+    ],
+    "studied_urls": [
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/8-tech-giants-want-new-encryption",
+      "https://www.theneurondaily.com/p/google-s-free-ai-predicts-cell-reactions",
+      "https://www.theneurondaily.com/p/anthropic-and-openai-want-ai-speed-limits",
+      "https://www.theneurondaily.com/p/got-ai-time-left-try-an-unsolved-problem",
+      "https://www.theneurondaily.com/p/schools-are-hiding-google-s-ai-search-answers",
+      "https://www.theneurondaily.com/p/november-27-friday",
+      "https://www.producthunt.com/products/meta",
+      "https://www.producthunt.com/products/clipzo",
+      "https://www.producthunt.com/products/lambdatest",
+      "https://www.producthunt.com/products/athletedata-mcp",
+      "https://www.producthunt.com/products/createos",
+      "https://www.producthunt.com/products/hicreator",
+      "https://www.producthunt.com/products/voxfusion",
+      "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "https://huggingface.co/blog/allenai/molmoweb2",
+      "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "https://huggingface.co/blog/voice-code-bench",
+      "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "https://www.grilled.media/feed-a-bee/",
+      "https://github.com/giovantenne/nixorium",
+      "https://formalverification.fail/",
+      "https://ai-killchain.airwars.org",
+      "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "https://www.producthunt.com/products/dockito",
+      "https://www.producthunt.com/products/wiro-ai",
+      "https://www.producthunt.com/products/faraday-4",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/december-4-wednesday",
+      "https://www.theneurondaily.com/p/8-tech-giants-want-new-encryption",
+      "https://www.producthunt.com/products/pictory",
+      "https://www.producthunt.com/products/deeta",
+      "https://www.producthunt.com/products/google",
+      "https://www.producthunt.com/products/zeniscan",
+      "https://www.producthunt.com/products/doodle-5",
+      "https://www.producthunt.com/products/chrupio",
+      "https://www.producthunt.com/products/mikama-for-stripe",
+      "https://huggingface.co/blog/qwen4",
+      "https://huggingface.co/blog/allenai/molmo3",
+      "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "https://bexx.io/post/future-of-software-is-open-source/",
+      "https://plaintextaccounting.org/",
+      "https://www.theneurondaily.com/p/december-4-wednesday",
+      "https://www.producthunt.com/products/finerd-split",
+      "https://www.producthunt.com/products/soduwork",
+      "https://www.producthunt.com/products/laravel-framework",
+      "https://www.producthunt.com/products/minimax",
+      "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "https://andonlabs.com/evals/mmm-bench",
+      "https://echo.ls/dots-cwc/",
+      "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "https://www.futurepedia.io/ai-tools/personal-assistant",
+      "https://www.futurepedia.io/ai-tools/research-assistant",
+      "https://www.futurepedia.io/ai-tools/spreadsheet-assistant",
+      "https://www.futurepedia.io/ai-tools/translators",
+      "https://www.futurepedia.io/ai-tools/presentations",
+      "https://www.futurepedia.io/ai-tools/productivity",
+      "https://www.futurepedia.io/ai-tools/video-enhancer",
+      "https://www.futurepedia.io/ai-tools/video-editing",
+      "https://www.producthunt.com/products/mozilla-ai",
+      "https://www.producthunt.com/products/mai-image-2-3",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/december-4-wednesday",
+      "https://www.producthunt.com/products/sixwings",
+      "https://www.producthunt.com/products/human-required",
+      "https://www.producthunt.com/products/spyfolio",
+      "https://www.producthunt.com/products/superlogical",
+      "https://www.producthunt.com/products/2026-year-in-code",
+      "https://www.producthunt.com/products/spelly-ai",
+      "https://www.producthunt.com/products/the-kluc",
+      "https://higgsfield.ai/creator-hub/changelog#runtime-contest",
+      "https://higgsfield.ai/creator-hub/changelog#higgsfield-arena",
+      "https://higgsfield.ai/creator-hub/changelog#higgsfield-talent",
+      "https://higgsfield.ai/creator-hub/changelog#2m-ai-film-workshop",
+      "https://higgsfield.ai/creator-hub/changelog#talent-contest-winners",
+      "https://higgsfield.ai/creator-hub/changelog#flux-3-1-image",
+      "https://higgsfield.ai/creator-hub/changelog#glm-5-4",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code",
+      "https://www.theneurondaily.com/p/openai-foundation-funds-nonprofit-ai-jobs",
+      "https://www.futurepedia.io/ai-tools/personal-assistant",
+      "https://www.futurepedia.io/ai-tools/research-assistant",
+      "https://www.futurepedia.io/ai-tools/spreadsheet-assistant",
+      "https://www.futurepedia.io/ai-tools/translators",
+      "https://www.futurepedia.io/ai-tools/video-enhancer",
+      "https://www.futurepedia.io/ai-tools/video-editing",
+      "https://www.producthunt.com/products/hook-demo",
+      "https://www.producthunt.com/products/morrow-5",
+      "https://www.producthunt.com/products/motn-ai",
+      "https://www.producthunt.com/products/cruise-2",
+      "https://www.producthunt.com/products/gemini-6",
+      "https://www.producthunt.com/products/socialprofiler",
+      "https://www.producthunt.com/products/numen-2",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-1",
+      "https://www.theneurondaily.com/p/deepmind-turned-28-000-papers-into-code",
+      "https://www.theneurondaily.com/p/openai-foundation-funds-nonprofit-ai-jobs",
+      "https://www.futurepedia.io/ai-tools/personal-assistant",
+      "https://www.futurepedia.io/ai-tools/research-assistant",
+      "https://www.futurepedia.io/ai-tools/spreadsheet-assistant",
+      "https://www.futurepedia.io/ai-tools/translators",
+      "https://www.futurepedia.io/ai-tools/productivity",
+      "https://www.futurepedia.io/ai-tools/video-enhancer",
+      "https://www.futurepedia.io/ai-tools/video-editing",
+      "https://www.producthunt.com/products/agnost-ai",
+      "https://www.producthunt.com/products/freebuff-2",
+      "https://www.producthunt.com/products/deckbell",
+      "https://www.producthunt.com/products/hestia",
+      "https://www.producthunt.com/products/makelead",
+      "https://www.producthunt.com/products/pen-buddy",
+      "https://www.producthunt.com/products/postatron",
+      "https://huggingface.co/blog/allenai/specter3",
+      "https://huggingface.co/blog/ssh-post-quantum",
+      "https://huggingface.co/blog/harness-adapters-for-all",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/openai-added-a-24-hour-chatgpt-timeout",
+      "https://www.theneurondaily.com/p/microsoft-wants-ai-limits-in-law",
+      "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-1",
+      "https://www.futurepedia.io/ai-tools/personal-assistant",
+      "https://www.futurepedia.io/ai-tools/research-assistant",
+      "https://www.producthunt.com/products/taktakbeam",
+      "https://www.producthunt.com/products/sky-by-skylark",
+      "https://www.producthunt.com/products/openai",
+      "https://www.producthunt.com/products/laminary",
+      "https://www.producthunt.com/products/minimax",
+      "https://www.producthunt.com/products/writesonic-2",
+      "https://www.producthunt.com/products/camelai",
+      "https://huggingface.co/blog/qvac/transcribepsy2",
+      "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "https://huggingface.co/blog/recall-eval",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/google-meta-aim-ai-at-disease",
+      "https://www.theneurondaily.com/p/openai-added-a-24-hour-chatgpt-timeout",
+      "https://www.futurepedia.io/ai-tools/personal-assistant",
+      "https://www.futurepedia.io/ai-tools/research-assistant",
+      "https://www.futurepedia.io/ai-tools/productivity",
+      "https://www.producthunt.com/products/soloriff",
+      "https://www.producthunt.com/products/tappla",
+      "https://www.producthunt.com/products/pocket-clear-2",
+      "https://www.producthunt.com/products/sidepulse",
+      "https://www.producthunt.com/products/pdfmaker",
+      "https://www.producthunt.com/products/echoes-4",
+      "https://www.producthunt.com/products/openai",
+      "https://huggingface.co/blog/training-swarms-part-2",
+      "https://huggingface.co/blog/hf-s3ream",
+      "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "https://huggingface.co/blog/phonon-15-languages",
+      "https://huggingface.co/blog/color-speech",
+      "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "https://github.com/plainprince/pwb",
+      "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "https://higgsfield.ai/creator-hub/changelog#gpt-6-3-astra",
+      "https://higgsfield.ai/creator-hub/changelog#seedance-2-5-draft-quality",
+      "https://higgsfield.ai/creator-hub/changelog#musical-cards",
+      "https://higgsfield.ai/creator-hub/changelog#flux-3-1-video",
+      "https://higgsfield.ai/creator-hub/changelog#nano-banana-3",
+      "https://higgsfield.ai/creator-hub/changelog#prompt-battle",
+      "https://higgsfield.ai/creator-hub/changelog#happy-wan-happy-wan-prime"
+    ],
+    "failed_urls": {},
+    "projects": {}
+  },
+  "heartbeat": {
+    "version": "35.0",
+    "pid": 10076,
+    "ts": 1797268599.925581,
+    "iso": "2026-12-14T17:16:39.925581+00:00",
+    "tg_offset": 129582909,
+    "status": "online"
+  },
+  "board": {
+    "version": 1,
+    "cards": {
+      "seo-auto-1797236726": {
+        "id": "seo-auto-1797236726",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-14T08:25:26Z"
+      },
+      "seo-auto-1797117598": {
+        "id": "seo-auto-1797117598",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-14T08:25:26Z"
+      },
+      "seo-auto-1797086394": {
+        "id": "seo-auto-1797086394",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-12T23:19:58Z"
+      },
+      "seo-auto-1797064807": {
+        "id": "seo-auto-1797064807",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-12T14:39:54Z"
+      },
+      "seo-auto-1796922174": {
+        "id": "seo-auto-1796922174",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-12T08:40:07Z"
+      },
+      "seo-auto-1796900618": {
+        "id": "seo-auto-1796900618",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-10T17:02:54Z"
+      },
+      "seo-auto-1796773278": {
+        "id": "seo-auto-1796773278",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-10T11:03:38Z"
+      },
+      "seo-auto-1796639326": {
+        "id": "seo-auto-1796639326",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-08T23:41:18Z"
+      },
+      "seo-auto-1796604945": {
+        "id": "seo-auto-1796604945",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-07T10:28:46Z"
+      },
+      "seo-auto-1796566275": {
+        "id": "seo-auto-1796566275",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-07T00:55:45Z"
+      },
+      "seo-auto-1796544666": {
+        "id": "seo-auto-1796544666",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-06T14:11:15Z"
+      },
+      "seo-auto-1796523053": {
+        "id": "seo-auto-1796523053",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-06T08:11:06Z"
+      },
+      "seo-auto-1796501447": {
+        "id": "seo-auto-1796501447",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-06T02:10:53Z"
+      },
+      "seo-auto-1796476520": {
+        "id": "seo-auto-1796476520",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-05T20:10:47Z"
+      },
+      "seo-auto-1796441210": {
+        "id": "seo-auto-1796441210",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "done",
+        "updated": "2026-12-05T13:15:20Z"
+      },
+      "domain:Virtual Office HQ (Primary RU)": {
+        "id": "domain:Virtual Office HQ (Primary RU)",
+        "title": "Virtual Office HQ (Primary RU): SEO 0/100 (HTTP ERR)",
+        "project": "Домены & GEO",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-14T08:27:12Z"
+      },
+      "domain:Virtual Office HQ (EN)": {
+        "id": "domain:Virtual Office HQ (EN)",
+        "title": "Virtual Office HQ (EN): SEO 0/100 (HTTP ERR)",
+        "project": "Домены & GEO",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-14T08:27:12Z"
+      },
+      "domain:Open V3 AI Store Builder": {
+        "id": "domain:Open V3 AI Store Builder",
+        "title": "Open V3 AI Store Builder: SEO 0/100 (HTTP ERR)",
+        "project": "Домены & GEO",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-14T08:27:12Z"
+      },
+      "domain:Virtual Office Mirror (UnitySpirit)": {
+        "id": "domain:Virtual Office Mirror (UnitySpirit)",
+        "title": "Virtual Office Mirror (UnitySpirit): SEO 0/100 (HTTP ERR)",
+        "project": "Домены & GEO",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-14T08:27:12Z"
+      },
+      "domain:Alberta Business Hub": {
+        "id": "domain:Alberta Business Hub",
+        "title": "Alberta Business Hub: SEO 0/100 (HTTP ERR)",
+        "project": "Домены & GEO",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-14T08:27:12Z"
+      },
+      "domain:Global Plus Tech": {
+        "id": "domain:Global Plus Tech",
+        "title": "Global Plus Tech: SEO 0/100 (HTTP ERR)",
+        "project": "Домены & GEO",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-14T08:27:12Z"
+      },
+      "domain:Unity Spirit Partners": {
+        "id": "domain:Unity Spirit Partners",
+        "title": "Unity Spirit Partners: SEO 0/100 (HTTP ERR)",
+        "project": "Домены & GEO",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-14T08:27:12Z"
+      },
+      "domain:GlobalAI Studio (Render)": {
+        "id": "domain:GlobalAI Studio (Render)",
+        "title": "GlobalAI Studio (Render): SEO 0/100 (HTTP ERR)",
+        "project": "Домены & GEO",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-14T08:27:12Z"
+      }
+    }
+  },
+  "reports": []
+}
