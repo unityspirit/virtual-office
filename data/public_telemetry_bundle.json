@@ -9,9 +9,9 @@
     "active_tier": "argon+carbon+hydrogen",
     "llm_ready": true,
     "local_daemon_online": true,
-    "last_cycle_iso": "2026-12-15T06:12:32.334253+00:00",
+    "last_cycle_iso": "2026-12-15T06:28:40.039453+00:00",
     "cycle_count": 179,
-    "memory_facts_count": 200,
+    "memory_facts_count": 201,
     "studied_urls_count": 179
   },
   "memory": {
@@ -170,12 +170,6 @@
         "ts": "2026-12-12"
       },
       {
-        "topic": "[Traffic] http://t.me/border_rubot?startapp=c_poizon_do_dveri я хочу чтоб ты сделал нам такой магази",
-        "insight": "http://t.me/border_rubot?startapp=c_poizon_do_dveri я хочу чтоб ты сделал нам такой магазин изучи проработай и сделай для нас такой сервис который мы назовем vlasloves: Приветствую, `@true1team`! На связи **Тим**, Личный ИИ-Директор в Globa",
-        "source": "self_learning",
-        "ts": "2026-12-05T15:26:08Z"
-      },
-      {
         "topic": "[Alberta] Неточный тест голоса, проанализируй ещё и сделай его таким же как на моём аудио.",
         "insight": "Неточный тест голоса, проанализируй ещё и сделай его таким же как на моём аудио.: Альберта, я зафиксировал фото вложение (`tg_8646_photo.jpg`), но само аудиосообщение или звуковой файл пока не дошли в текстовом потоке. Чтобы синтезировать и",
         "source": "self_learning",
@@ -258,6 +252,12 @@
         "insight": "Урок: использовать PromptMaster для автозапуска",
         "source": "self_learning",
         "ts": "2026-12-14T10:36:37Z"
+      },
+      {
+        "topic": "[Главный Штаб] <iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/cKiE3TNNPxY?si=hHOnKn0",
+        "insight": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/cKiE3TNNPxY?si=hHOnKn0uNVVQ5Je-\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encry: Vladislav, Tim is online. Regarding yo",
+        "source": "self_learning",
+        "ts": "2026-12-15T06:18:40Z"
       }
     ],
     "studied_urls": [
@@ -447,9 +447,9 @@
   "heartbeat": {
     "version": "35.0",
     "pid": 10076,
-    "ts": 1797315152.334253,
-    "iso": "2026-12-15T06:12:32.334253+00:00",
-    "tg_offset": 129582909,
+    "ts": 1797316120.0394533,
+    "iso": "2026-12-15T06:28:40.039453+00:00",
+    "tg_offset": 129582911,
     "status": "online"
   },
   "board": {
