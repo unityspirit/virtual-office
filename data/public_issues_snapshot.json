@@ -361,11 +361,11 @@
   },
   {
     "number": 80016,
-    "title": "CMD: Virtual Office HQ (Primary RU): SEO 100/100 (HTTP 200) | PROJ: Домены & GEO",
-    "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://globalteampartners.github.io/virtual-office/\n\nОценка 100/100 · HTTP 200",
-    "state": "closed",
-    "created_at": "2026-12-15T05:17:57Z",
-    "updated_at": "2026-12-15T05:17:57Z",
+    "title": "CMD: Virtual Office HQ (Primary RU): SEO 0/100 (HTTP ERR) | PROJ: Домены & GEO",
+    "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://globalteampartners.github.io/virtual-office/\n\nSSL/HTTPS ошибка — требуется обновление сертификата",
+    "state": "open",
+    "created_at": "2026-12-16T00:12:52Z",
+    "updated_at": "2026-12-16T00:12:52Z",
     "comments": 1,
     "labels": [
       {
@@ -385,11 +385,11 @@
   },
   {
     "number": 80017,
-    "title": "CMD: Virtual Office HQ (EN): SEO 99/100 (HTTP 200) | PROJ: Домены & GEO",
-    "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://globalteampartners.github.io/virtual-office/index_en.html\n\nОценка 99/100 · HTTP 200",
-    "state": "closed",
-    "created_at": "2026-12-15T05:17:57Z",
-    "updated_at": "2026-12-15T05:17:57Z",
+    "title": "CMD: Virtual Office HQ (EN): SEO 0/100 (HTTP ERR) | PROJ: Домены & GEO",
+    "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://globalteampartners.github.io/virtual-office/index_en.html\n\nSSL/HTTPS ошибка — требуется обновление сертификата",
+    "state": "open",
+    "created_at": "2026-12-16T00:12:52Z",
+    "updated_at": "2026-12-16T00:12:52Z",
     "comments": 1,
     "labels": [
       {
@@ -409,11 +409,11 @@
   },
   {
     "number": 80018,
-    "title": "CMD: Open V3 AI Store Builder: SEO 99/100 (HTTP 200) | PROJ: Домены & GEO",
-    "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://globalteampartners.github.io/virtual-office/ai_store_builder/\n\nОценка 99/100 · HTTP 200",
-    "state": "closed",
-    "created_at": "2026-12-15T05:17:57Z",
-    "updated_at": "2026-12-15T05:17:57Z",
+    "title": "CMD: Open V3 AI Store Builder: SEO 0/100 (HTTP ERR) | PROJ: Домены & GEO",
+    "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://globalteampartners.github.io/virtual-office/ai_store_builder/\n\nSSL/HTTPS ошибка — требуется обновление сертификата",
+    "state": "open",
+    "created_at": "2026-12-16T00:12:52Z",
+    "updated_at": "2026-12-16T00:12:52Z",
     "comments": 1,
     "labels": [
       {
@@ -433,11 +433,11 @@
   },
   {
     "number": 80019,
-    "title": "CMD: Virtual Office Mirror (UnitySpirit): SEO 86/100 (HTTP 200) | PROJ: Домены & GEO",
-    "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://unityspirit.github.io/virtual-office/\n\nОценка 86/100 · HTTP 200",
-    "state": "closed",
-    "created_at": "2026-12-15T05:17:57Z",
-    "updated_at": "2026-12-15T05:17:57Z",
+    "title": "CMD: Virtual Office Mirror (UnitySpirit): SEO 0/100 (HTTP ERR) | PROJ: Домены & GEO",
+    "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://unityspirit.github.io/virtual-office/\n\nSSL/HTTPS ошибка — требуется обновление сертификата",
+    "state": "open",
+    "created_at": "2026-12-16T00:12:52Z",
+    "updated_at": "2026-12-16T00:12:52Z",
     "comments": 1,
     "labels": [
       {
@@ -460,8 +460,8 @@
     "title": "CMD: Alberta Business Hub: SEO 100/100 (HTTP 200) | PROJ: Домены & GEO",
     "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://unityspirit.github.io/alberta-hub/\n\nОценка 100/100 · HTTP 200",
     "state": "closed",
-    "created_at": "2026-12-15T05:17:57Z",
-    "updated_at": "2026-12-15T05:17:57Z",
+    "created_at": "2026-12-16T00:12:52Z",
+    "updated_at": "2026-12-16T00:12:52Z",
     "comments": 1,
     "labels": [
       {
@@ -484,8 +484,8 @@
     "title": "CMD: Global Plus Tech: SEO 0/100 (HTTP ERR) | PROJ: Домены & GEO",
     "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://globalplus.tech/\n\nSSL/HTTPS ошибка — требуется обновление сертификата",
     "state": "open",
-    "created_at": "2026-12-15T05:17:57Z",
-    "updated_at": "2026-12-15T05:17:57Z",
+    "created_at": "2026-12-16T00:12:52Z",
+    "updated_at": "2026-12-16T00:12:52Z",
     "comments": 1,
     "labels": [
       {
@@ -508,8 +508,8 @@
     "title": "CMD: Unity Spirit Partners: SEO 100/100 (HTTP 200) | PROJ: Домены & GEO",
     "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://unityspiritpartners.com/\n\nОценка 100/100 · HTTP 200",
     "state": "closed",
-    "created_at": "2026-12-15T05:17:57Z",
-    "updated_at": "2026-12-15T05:17:57Z",
+    "created_at": "2026-12-16T00:12:52Z",
+    "updated_at": "2026-12-16T00:12:52Z",
     "comments": 1,
     "labels": [
       {
@@ -529,11 +529,11 @@
   },
   {
     "number": 80023,
-    "title": "CMD: GlobalAI Studio (Render): SEO 69/100 (HTTP 200) | PROJ: Домены & GEO",
-    "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://globalai-studio.onrender.com/\n\nОценка 69/100 · HTTP 200",
+    "title": "CMD: GlobalAI Studio (Render): SEO 0/100 (HTTP ERR) | PROJ: Домены & GEO",
+    "body": "Проект: Домены & GEO\nАгент: agent_seo\nURL: https://globalai-studio.onrender.com/\n\nSSL/HTTPS ошибка — требуется обновление сертификата",
     "state": "open",
-    "created_at": "2026-12-15T05:17:57Z",
-    "updated_at": "2026-12-15T05:17:57Z",
+    "created_at": "2026-12-16T00:12:52Z",
+    "updated_at": "2026-12-16T00:12:52Z",
     "comments": 1,
     "labels": [
       {
