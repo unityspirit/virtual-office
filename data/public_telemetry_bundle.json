@@ -9,7 +9,7 @@
     "active_tier": "argon+carbon+hydrogen",
     "llm_ready": true,
     "local_daemon_online": true,
-    "last_cycle_iso": "2026-12-17T09:32:50.365981+00:00",
+    "last_cycle_iso": "2026-12-17T09:48:27.407575+00:00",
     "cycle_count": 208,
     "memory_facts_count": 232,
     "studied_urls_count": 208
@@ -476,8 +476,8 @@
   "heartbeat": {
     "version": "35.0",
     "pid": 4112,
-    "ts": 1797499970.3659809,
-    "iso": "2026-12-17T09:32:50.365981+00:00",
+    "ts": 1797500907.4075758,
+    "iso": "2026-12-17T09:48:27.407575+00:00",
     "tg_offset": 129582919,
     "status": "online"
   },
