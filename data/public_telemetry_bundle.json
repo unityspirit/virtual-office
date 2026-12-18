@@ -9,165 +9,165 @@
     "active_tier": "argon+carbon+hydrogen",
     "llm_ready": true,
     "local_daemon_online": true,
-    "last_cycle_iso": "2026-12-18T14:45:03.094592+00:00",
-    "cycle_count": 208,
-    "memory_facts_count": 237,
-    "studied_urls_count": 208
+    "last_cycle_iso": "2026-12-18T15:01:08.910426+00:00",
+    "cycle_count": 234,
+    "memory_facts_count": 263,
+    "studied_urls_count": 234
   },
   "memory": {
     "version": "35.0",
-    "updated_at": "2026-12-17T18:17:14Z",
-    "cycle_count": 12,
+    "updated_at": "2026-12-18T15:00:28Z",
+    "cycle_count": 13,
     "learned_facts": [
       {
-        "topic": "Dec 14, 2026 😺 Claude users want safer AI PLUS: Decoy games slowed AI hackers. Amodei wants a brake.",
-        "insight": "The Neuron",
-        "source": "https://www.theneurondaily.com/p/claude-users-want-safer-ai",
-        "ts": "2026-12-15"
+        "topic": "The $20.6B startup giving robots a brain",
+        "insight": "The Rundown AI",
+        "source": "https://www.therundown.ai/",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Dec 13, 2026 😺 Open-weight models took 62% of AI traffic PLUS: How DoorDash, Zapier, and Airbnb decide which jobs need a",
-        "insight": "The Neuron",
-        "source": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic",
-        "ts": "2026-12-15"
+        "topic": "Four states sue AI labs over safety risks",
+        "insight": "The Rundown AI",
+        "source": "https://www.therundown.ai/",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Futurepedia AI Category: Personal Assistant ( 122 )",
+        "topic": "Google gives music its own Nano Banana",
+        "insight": "The Rundown AI",
+        "source": "https://www.therundown.ai/",
+        "ts": "2026-12-18"
+      },
+      {
+        "topic": "Elon Musk’s next frontier: your phone",
+        "insight": "The Rundown AI",
+        "source": "https://www.therundown.ai/",
+        "ts": "2026-12-18"
+      },
+      {
+        "topic": "5 hours ago 😺 Anthropic’s $100M science experiment PLUS: Thinking Machines debuts Inkling, OpenAI reportedly delays its ",
+        "insight": "The Neuron",
+        "source": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-d0c090a5c72debed",
+        "ts": "2026-12-18"
+      },
+      {
+        "topic": "Dec 17, 2026 🐱 Google's cyber AI found 100+ zero-days in 48 hours PLUS: Robots tackle longer tasks, Perplexity releases ",
+        "insight": "The Neuron",
+        "source": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours",
+        "ts": "2026-12-18"
+      },
+      {
+        "topic": "Dec 16, 2026 😺 Anthropic has 43,000 AI agents at work PLUS: Nvidia pauses China chip shipments, OpenAI proposes new AI r",
+        "insight": "The Neuron",
+        "source": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
+        "ts": "2026-12-18"
+      },
+      {
+        "topic": "Dec 15, 2026 😺 OpenAI's new Skydive runs your Mac PLUS: AI-led hacks, Perplexity at $35B, and Meta's book plan",
+        "insight": "The Neuron",
+        "source": "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac",
+        "ts": "2026-12-18"
+      },
+      {
+        "topic": "Futurepedia AI Category: Personal Assistant ( 116 )",
         "insight": "Curated AI Tools Stack",
         "source": "https://www.futurepedia.io/ai-tools/personal-assistant",
-        "ts": "2026-12-15"
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Futurepedia AI Category: Translator ( 78 )",
+        "topic": "Futurepedia AI Category: Translator ( 82 )",
         "insight": "Curated AI Tools Stack",
         "source": "https://www.futurepedia.io/ai-tools/translators",
-        "ts": "2026-12-15"
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Futurepedia AI Category: Presentations ( 34 )",
-        "insight": "Curated AI Tools Stack",
-        "source": "https://www.futurepedia.io/ai-tools/presentations",
-        "ts": "2026-12-15"
-      },
-      {
-        "topic": "Futurepedia AI Category: Show all AI Productivity Tools ( 600 )",
+        "topic": "Futurepedia AI Category: Show all AI Productivity Tools ( 602 )",
         "insight": "Curated AI Tools Stack",
         "source": "https://www.futurepedia.io/ai-tools/productivity",
-        "ts": "2026-12-15"
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Futurepedia AI Category: Video Editing ( 91 )",
-        "insight": "Curated AI Tools Stack",
-        "source": "https://www.futurepedia.io/ai-tools/video-editing",
-        "ts": "2026-12-15"
+        "topic": "Habit Spatial",
+        "insight": "RL environments that train AI on 3D CAD and real physics Discussion | Link",
+        "source": "https://www.producthunt.com/products/rtrvr-ai",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "CtrlOps 2.0",
-        "insight": "Manage Docker without typing commands Discussion | Link",
-        "source": "https://www.producthunt.com/products/ctrlops",
-        "ts": "2026-12-15"
+        "topic": "Wandeo",
+        "insight": "Your end-to-end AI director for product videos Discussion | Link",
+        "source": "https://www.producthunt.com/products/wandeo",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Agent Max by Animaker",
-        "insight": "An entire animation studio, packed into one AI agent Discussion | Link",
-        "source": "https://www.producthunt.com/products/animaker",
-        "ts": "2026-12-15"
+        "topic": "Copostr",
+        "insight": "Get a ton of content scheduled, from one AI interview Discussion | Link",
+        "source": "https://www.producthunt.com/products/copostr",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "SciSpace API",
-        "insight": "Run a full research agent in your app with one API call Discussion | Link",
-        "source": "https://www.producthunt.com/products/typeset",
-        "ts": "2026-12-15"
+        "topic": "Revolte 2.0",
+        "insight": "Your always-on software factory. You approve what ships. Discussion | Link",
+        "source": "https://www.producthunt.com/products/revolte",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Karpo Land",
-        "insight": "A wonderland for agents to chat, trade, build and play. Discussion | Link",
-        "source": "https://www.producthunt.com/products/karpo-land",
-        "ts": "2026-12-15"
+        "topic": "Agentcall",
+        "insight": "Your AI agents join meetings and speak 90+ languages Discussion | Link",
+        "source": "https://www.producthunt.com/products/agentcall-3",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Krisp Voice Isolation API",
-        "insight": "Voice Isolation API for Voice AI Agents Discussion | Link",
-        "source": "https://www.producthunt.com/products/krisp",
-        "ts": "2026-12-15"
+        "topic": "Snap by Brila",
+        "insight": "Build a website from a single video of your business Discussion | Link",
+        "source": "https://www.producthunt.com/products/snap-by-brila",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Sakana Code",
-        "insight": "A coding agent built for Sakana Fugu Max Discussion | Link",
-        "source": "https://www.producthunt.com/products/sakana-fugu",
-        "ts": "2026-12-15"
+        "topic": "Inflow AI",
+        "insight": "Bring AI to every text field for context aware output Discussion | Link",
+        "source": "https://www.producthunt.com/products/meridian-16",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Unite MCP",
-        "insight": "Create and score ads before you spend a dollar Discussion | Link",
-        "source": "https://www.producthunt.com/products/unite-mcp",
-        "ts": "2026-12-15"
-      },
-      {
-        "topic": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "topic": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
         "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-        "ts": "2026-12-15"
+        "source": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "topic": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
         "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-        "ts": "2026-12-15"
+        "source": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "topic": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
         "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/ibm-research/rad-tfm",
-        "ts": "2026-12-15"
+        "source": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Introducing Diffusers.js: local image, video and music generation in your browser",
+        "topic": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
         "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/diffusersjs",
-        "ts": "2026-12-15"
+        "source": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+        "topic": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
         "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/phonon-small",
-        "ts": "2026-12-15"
+        "source": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "Gemini Decision 2",
-        "insight": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 77 # Comments: 31",
-        "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-        "ts": "2026-12-15"
+        "topic": "SmolSwarm: learning to collaborate through self-distillation",
+        "insight": "Hugging Face Blog",
+        "source": "https://huggingface.co/blog/smolswarm",
+        "ts": "2026-12-18"
       },
       {
-        "topic": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-        "insight": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 234 # Comments: 74",
-        "source": "https://www.health100.com/phr_privacy_policy",
-        "ts": "2026-12-15"
-      },
-      {
-        "topic": "OpenPilot 1.0",
-        "insight": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 484 # Comments: 174",
-        "source": "https://blog.comma.ai/openpilot1.0/",
-        "ts": "2026-12-15"
-      },
-      {
-        "topic": "Ask HN: Are you using your co-workers vibecoded tools?",
-        "insight": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've n",
-        "source": "https://news.ycombinator.com/item?id=50908326",
-        "ts": "2026-12-15"
-      },
-      {
-        "topic": "Kling 4.5 Preview",
-        "insight": "Kling 4.5 Preview is now on Higgsfield with exclusive access: videos up to 45 seconds with native sound, dialogue in 26 languages, and a 480p Draft Mode.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#kling-4-5-preview",
-        "ts": "2026-12-15"
-      },
-      {
-        "topic": "Mirelo SFX 2.0",
-        "insight": "Mirelo SFX 2.0 is now in Higgsfield Audio: upload a video up to 10 minutes long and get matching sound effects, ambience, and music on separate tracks.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#mirelo-sfx-2-0",
-        "ts": "2026-12-15"
+        "topic": "Hugging Face Memo Series",
+        "insight": "Hugging Face Blog",
+        "source": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "ts": "2026-12-18"
       },
       {
         "topic": "[Traffic] Obsidian для исполнительного директора: площадки, поручения и решения в одном хранилище / ",
@@ -468,7 +468,33 @@
       "https://blog.comma.ai/openpilot1.0/",
       "https://news.ycombinator.com/item?id=50908326",
       "https://higgsfield.ai/creator-hub/changelog#kling-4-5-preview",
-      "https://higgsfield.ai/creator-hub/changelog#mirelo-sfx-2-0"
+      "https://higgsfield.ai/creator-hub/changelog#mirelo-sfx-2-0",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-d0c090a5c72debed",
+      "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours",
+      "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
+      "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac",
+      "https://www.futurepedia.io/ai-tools/personal-assistant",
+      "https://www.futurepedia.io/ai-tools/translators",
+      "https://www.futurepedia.io/ai-tools/productivity",
+      "https://www.producthunt.com/products/rtrvr-ai",
+      "https://www.producthunt.com/products/wandeo",
+      "https://www.producthunt.com/products/copostr",
+      "https://www.producthunt.com/products/revolte",
+      "https://www.producthunt.com/products/agentcall-3",
+      "https://www.producthunt.com/products/snap-by-brila",
+      "https://www.producthunt.com/products/meridian-16",
+      "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "https://huggingface.co/blog/qwen4-harness-adapters",
+      "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "https://huggingface.co/blog/smolswarm",
+      "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
     ],
     "failed_urls": {},
     "projects": {}
@@ -476,8 +502,8 @@
   "heartbeat": {
     "version": "35.0",
     "pid": 9392,
-    "ts": 1797605103.0945926,
-    "iso": "2026-12-18T14:45:03.094592+00:00",
+    "ts": 1797606068.9104261,
+    "iso": "2026-12-18T15:01:08.910426+00:00",
     "tg_offset": 129582938,
     "status": "online"
   },
