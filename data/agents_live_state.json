@@ -1,6 +1,6 @@
 {
   "schema_version": "34.7",
-  "generated_at": "2026-12-20T05:09:47Z",
+  "generated_at": "2026-12-20T05:10:22Z",
   "repos": {
     "primary": "GlobalTeamPartners/remote-agents-control",
     "mirror": "unityspirit/remote-agents-control"
@@ -231,7 +231,7 @@
     "seo_agents_installed": 24,
     "local_seo_score": 98.0,
     "live_seo_score": 73.7,
-    "cloud_cycle": 0,
+    "cloud_cycle": 235,
     "open_issues": 0,
     "closed_issues": 0,
     "board_total_cards": 214,
@@ -241,7 +241,7 @@
     "tasks_done": 223
   },
   "seo_health": {
-    "last_run_iso": "2026-12-19T16:24:03Z",
+    "last_run_iso": "2026-12-20T05:10:10Z",
     "trigger": "periodic_6h",
     "domains": [
       {
@@ -598,7 +598,43 @@
       "seo-content-autofix"
     ]
   },
-  "team_bots": [],
+  "team_bots": [
+    {
+      "login": "unityspiritteam@gmail.com",
+      "full_name": "Vlaslav (Owner — Unity Spirit Partners)",
+      "director_name": "Тим",
+      "bot_username": "pending_setup",
+      "status": "not_configured"
+    },
+    {
+      "login": "aliashirani",
+      "full_name": "Alberta Shirani",
+      "director_name": "Директор Альберты",
+      "bot_username": "pending_setup",
+      "status": "not_configured"
+    },
+    {
+      "login": "yvyatkin",
+      "full_name": "Юрий Вяткин",
+      "director_name": "Директор Юрия",
+      "bot_username": "pending_setup",
+      "status": "not_configured"
+    },
+    {
+      "login": "mshlomon",
+      "full_name": "@MShlomoN (BMWecker)",
+      "director_name": "Аршак",
+      "bot_username": "pending_setup",
+      "status": "active"
+    },
+    {
+      "login": "swat9248",
+      "full_name": "@swat9248 (Партнёр Офиса)",
+      "director_name": "Тим",
+      "bot_username": "@unitybusinessbot",
+      "status": "active"
+    }
+  ],
   "agent_task_counts": {
     "agent_seo": {
       "total": 25,
@@ -730,23 +766,23 @@
           "seo-dataforseo",
           "seo-drift"
         ],
-        "details": "Запускается ПЕРВЫМ при старте Windows и каждые 6ч. Последний цикл: 2026-12-19T16:24:03Z. Выполняет 47 on-page проверок, GEO/llms.txt, Schema, Sitemap и Drift."
+        "details": "Запускается ПЕРВЫМ при старте Windows и каждые 6ч. Последний цикл: 2026-12-20T05:10:10Z. Выполняет 47 on-page проверок, GEO/llms.txt, Schema, Sitemap и Drift."
       },
       {
         "id": "agent_cloud",
         "label": "Cloud Agents 24/7",
-        "sub": "Цикл #0 · Hydrogen/Argon",
+        "sub": "Цикл #235 · Hydrogen/Argon",
         "tier": 3,
         "kind": "agent",
         "status": "active",
-        "metric": "Цикл #0",
+        "metric": "Цикл #235",
         "skills": [
           "cloud_agent_worker",
           "GitHub Actions",
           "Auto-Study URLs",
           "Memory Sync"
         ],
-        "details": "Автономный облачный совет 24/7 на GitHub Actions. Движок: structured-cloud-analyzer."
+        "details": "Автономный облачный совет 24/7 на GitHub Actions. Движок: structured-cloud-analyzer (добавьте GEMINI_API_KEY в GitHub Secrets)."
       },
       {
         "id": "agent_store",
@@ -1562,7 +1598,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-19T16:24:03Z",
+      "updated_at": "2026-12-20T05:10:10Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1583,7 +1619,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-19T16:24:03Z",
+      "updated_at": "2026-12-20T05:10:10Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1605,7 +1641,7 @@
         "seo-ecommerce"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-19T16:24:03Z",
+      "updated_at": "2026-12-20T05:10:10Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1626,7 +1662,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-19T16:24:03Z",
+      "updated_at": "2026-12-20T05:10:10Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1648,7 +1684,7 @@
         "seo-local"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-19T16:24:03Z",
+      "updated_at": "2026-12-20T05:10:10Z",
       "user_key": "alberta",
       "user_label": "💎 Альберта",
       "action_plan_ru": "Трипваер 490 ₽ -> клуб 1M ₽: применить CRO/Copywriting/SEO-Local, подключить ЮKassa/Prodamus и вести работу в едином боте @unitybusinessbot."
@@ -1669,7 +1705,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-19T16:24:03Z",
+      "updated_at": "2026-12-20T05:10:10Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1690,7 +1726,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-19T16:24:03Z",
+      "updated_at": "2026-12-20T05:10:10Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1712,7 +1748,7 @@
         "semrush-competitor-gap"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-19T16:24:03Z",
+      "updated_at": "2026-12-20T05:10:10Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -6311,16 +6347,73 @@
   ],
   "live_feed": [
     {
-      "ts": "2026-12-19T16:24:03Z",
+      "ts": "2026-12-20T05:10:10Z",
       "actor": "Claude SEO-Автопилот",
       "kind": "seo",
       "text": "Выполнен цикл (periodic_6h): локал 98.0/100, домены 0.0/100, задач: 1"
+    },
+    {
+      "ts": "2026-11-26T13:42:55.485237+00:00",
+      "actor": "Директор (Татьяна tentorium.ru)",
+      "kind": "director",
+      "text": "Исполнен запрос (#123): git config --global url.\"https://[СКРЫТЫЙ_GITHUB_TOKEN]@github.com/\".insteadOf \"https://github.com/\"\nввёл- проверяй"
+    },
+    {
+      "ts": "2026-11-26T13:48:19.907276+00:00",
+      "actor": "Директор (Главный Штаб)",
+      "kind": "director",
+      "text": "Исполнен запрос (#122): Сделай бэкраунд на фоне синтаура Торонто и улучши качество фото людей на фото — контекст: Study this photo and tell how we can set up LLC and get 500000$\n\n[Вложение сохранено в Офи"
+    },
+    {
+      "ts": "2026-11-26T13:51:31.159779+00:00",
+      "actor": "Директор (Главный Штаб)",
+      "kind": "director",
+      "text": "Исполнен запрос (#122): Обработай фото сам и отправь сюда готовый вариант и не путай задачи!!! — контекст: Сделай бэкраунд на фоне синтаура Торонто и улучши качество фото людей на фото — контекст: Study t"
+    },
+    {
+      "ts": "2026-11-26T13:59:16.567743+00:00",
+      "actor": "Директор (Личный Офис: @mshlomon)",
+      "kind": "director",
+      "text": "Исполнен запрос (#124): PC@DESKTOP-4EMMQFV MINGW64 ~\n$ git config --global --get-regexp url\nurl.https://[СКРЫТЫЙ_GITHUB_TOKEN]@github.com/.insteadof https://github.com/"
+    },
+    {
+      "ts": "2026-11-26T14:04:11.218922+00:00",
+      "actor": "Директор (Главный Штаб)",
+      "kind": "director",
+      "text": "Исполнен запрос (#125): https://www.facebook.com/share/v/1C2KGFxLE1/"
+    },
+    {
+      "ts": "2026-11-26T14:11:24.940121+00:00",
+      "actor": "Директор (Личный Офис: @mshlomon)",
+      "kind": "director",
+      "text": "Исполнен запрос (#126): пидор! это актуальный токен! — контекст: Хватит мозги мне ебать! изучи репы, которые я тебе сказал"
+    },
+    {
+      "ts": "2026-11-26T14:11:42.818475+00:00",
+      "actor": "Директор (Главный Штаб)",
+      "kind": "director",
+      "text": "Исполнен запрос (#125): Сделай план как мы можем сделать тоже самое с нашей компанией LLC или что нам ещё требуется — контекст: https://www.facebook.com/share/v/1C2KGFxLE1/ (https://www.facebook.com/share"
+    },
+    {
+      "ts": "2026-11-26T14:11:46.616617+00:00",
+      "actor": "Директор (Alberta)",
+      "kind": "director",
+      "text": "Выдана сводка по папке «Alberta»"
+    },
+    {
+      "ts": "2026-11-26T14:11:52.577512+00:00",
+      "actor": "Директор (Личный Офис: @mshlomon)",
+      "kind": "director",
+      "text": "Исполнен запрос (#126): Хватит мозги мне ебать! изучи репы, которые я тебе сказал"
+    },
+    {
+      "ts": "2026-11-26T14:13:12.561599+00:00",
+      "actor": "Директор (Alberta)",
+      "kind": "director",
+      "text": "Запущен шаг #1 в папке «Alberta» (Задача #127)"
     }
   ],
   "fetch_errors": [
-    "issues:<urlopen error [Errno 11001] getaddrinfo failed>",
-    "telemetry:<urlopen error [Errno 11001] getaddrinfo failed>",
-    "director_actions:<urlopen error [Errno 11001] getaddrinfo failed>",
-    "registry:<urlopen error [Errno 11001] getaddrinfo failed>"
+    "issues:HTTP Error 404: Not Found"
   ]
 }
