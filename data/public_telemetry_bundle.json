@@ -9,7 +9,7 @@
     "active_tier": "argon+carbon+hydrogen",
     "llm_ready": true,
     "local_daemon_online": true,
-    "last_cycle_iso": "2026-12-21T19:52:57.102311+00:00",
+    "last_cycle_iso": "2026-12-22T04:43:48.298591+00:00",
     "cycle_count": 234,
     "memory_facts_count": 266,
     "studied_urls_count": 234
@@ -200,12 +200,6 @@
         "ts": "2026-12-16T13:02:45Z"
       },
       {
-        "topic": "[Traffic] Тест задачи",
-        "insight": "Урок: использовать PromptMaster для автозапуска",
-        "source": "self_learning",
-        "ts": "2026-12-16T13:42:52Z"
-      },
-      {
         "topic": "[Главный Штаб] что эта за отчет раскажи",
         "insight": "Проанализировать и разъяснить содержание отчета по исследованию платформы Nexera для внедрения их опыта в нашу систему.: Власлав, Тим на связи. Разбираю ваш вопрос по **Nexera App (`start.nexera-app.com`)** и отчёту/анализу, который мы сфор",
         "source": "self_learning",
@@ -258,6 +252,12 @@
         "insight": "Создать коллаж из ранее загруженных фотографий tg_9432, tg_9433 и tg_9434.: Михаил, приветствую! На связи **Тим**, твой Личный ИИ-Директор. **Прямой ответ:** Сам файл изображения (физический `.jpg` или `.png` коллажа) напрямую через текстов",
         "source": "self_learning",
         "ts": "2026-12-18T22:29:41Z"
+      },
+      {
+        "topic": "[Traffic] Тест задачи",
+        "insight": "Урок: использовать PromptMaster для автозапуска",
+        "source": "self_learning",
+        "ts": "2026-12-21T20:08:26Z"
       }
     ],
     "studied_urls": [
@@ -501,22 +501,30 @@
   },
   "heartbeat": {
     "version": "35.0",
-    "pid": 12744,
-    "ts": 1797882777.1023114,
-    "iso": "2026-12-21T19:52:57.102311+00:00",
+    "pid": 3680,
+    "ts": 1797914628.2985919,
+    "iso": "2026-12-22T04:43:48.298591+00:00",
     "tg_offset": 129582943,
     "status": "online"
   },
   "board": {
     "version": 1,
     "cards": {
+      "seo-auto-1797912297": {
+        "id": "seo-auto-1797912297",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-22T04:04:57Z"
+      },
       "seo-auto-1797880601": {
         "id": "seo-auto-1797880601",
         "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
         "project": "SEO-Автопилот (35 скиллов)",
         "owner": "agent_seo",
-        "status": "in_progress",
-        "updated": "2026-12-21T19:16:41Z"
+        "status": "done",
+        "updated": "2026-12-22T04:04:57Z"
       },
       "seo-auto-1797743322": {
         "id": "seo-auto-1797743322",
@@ -622,21 +630,13 @@
         "status": "done",
         "updated": "2026-12-17T12:46:06Z"
       },
-      "seo-auto-1797468355": {
-        "id": "seo-auto-1797468355",
-        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
-        "project": "SEO-Автопилот (35 скиллов)",
-        "owner": "agent_seo",
-        "status": "done",
-        "updated": "2026-12-17T06:46:06Z"
-      },
       "domain:Virtual Office HQ (Primary RU)": {
         "id": "domain:Virtual Office HQ (Primary RU)",
         "title": "Virtual Office HQ (Primary RU): SEO 0/100 (HTTP ERR)",
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-21T19:17:37Z"
+        "updated": "2026-12-22T04:05:40Z"
       },
       "domain:Virtual Office HQ (EN)": {
         "id": "domain:Virtual Office HQ (EN)",
@@ -644,7 +644,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-21T19:17:37Z"
+        "updated": "2026-12-22T04:05:40Z"
       },
       "domain:Open V3 AI Store Builder": {
         "id": "domain:Open V3 AI Store Builder",
@@ -652,7 +652,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-21T19:17:37Z"
+        "updated": "2026-12-22T04:05:40Z"
       },
       "domain:Virtual Office Mirror (UnitySpirit)": {
         "id": "domain:Virtual Office Mirror (UnitySpirit)",
@@ -660,7 +660,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-21T19:17:37Z"
+        "updated": "2026-12-22T04:05:40Z"
       },
       "domain:Alberta Business Hub": {
         "id": "domain:Alberta Business Hub",
@@ -668,7 +668,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-21T19:17:37Z"
+        "updated": "2026-12-22T04:05:40Z"
       },
       "domain:Global Plus Tech": {
         "id": "domain:Global Plus Tech",
@@ -676,7 +676,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-21T19:17:37Z"
+        "updated": "2026-12-22T04:05:40Z"
       },
       "domain:Unity Spirit Partners": {
         "id": "domain:Unity Spirit Partners",
@@ -684,7 +684,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-21T19:17:37Z"
+        "updated": "2026-12-22T04:05:40Z"
       },
       "domain:GlobalAI Studio (Render)": {
         "id": "domain:GlobalAI Studio (Render)",
@@ -692,7 +692,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-21T19:17:37Z"
+        "updated": "2026-12-22T04:05:40Z"
       },
       "CARD-9002": {
         "id": "CARD-9002",
