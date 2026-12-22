@@ -1,6 +1,6 @@
 {
   "schema_version": "34.7",
-  "generated_at": "2026-12-21T19:17:37Z",
+  "generated_at": "2026-12-22T04:05:40Z",
   "repos": {
     "primary": "GlobalTeamPartners/remote-agents-control",
     "mirror": "unityspirit/remote-agents-control"
@@ -241,7 +241,7 @@
     "tasks_done": 223
   },
   "seo_health": {
-    "last_run_iso": "2026-12-21T19:17:37Z",
+    "last_run_iso": "2026-12-22T04:05:40Z",
     "trigger": "periodic_6h",
     "domains": [
       {
@@ -294,41 +294,6 @@
       }
     ],
     "drift_runs": [
-      {
-        "ts": "2026-12-18T17:40:55Z",
-        "local_avg": 98.0,
-        "live_avg": 0.0,
-        "local_scores": {
-          "index.html": 100,
-          "index_en.html": 99,
-          "ai_store_builder/index.html": 99,
-          "Traffic/index.html": 99,
-          "12_IT_Products/index.html": 98,
-          "AI_Skills_And_Macro_Stabilization/index.html": 94,
-          "globalfilms/index.html": 96,
-          "agents_live/index.html": 99,
-          "Unity_Office_App_Installer.html": 98
-        },
-        "live_scores": {
-          "https://globalteampartners.github.io/virtual-office/": 0,
-          "https://globalteampartners.github.io/virtual-office/index_en.html": 0,
-          "https://globalteampartners.github.io/virtual-office/ai_store_builder/": 0,
-          "https://unityspirit.github.io/virtual-office/": 0,
-          "https://unityspirit.github.io/alberta-hub/": 0,
-          "https://globalplus.tech/": 0,
-          "https://unityspiritpartners.com/": 0,
-          "https://globalai-studio.onrender.com/": 0
-        },
-        "drifts": [
-          "https://globalteampartners.github.io/virtual-office/: 100 -> 0",
-          "https://globalteampartners.github.io/virtual-office/index_en.html: 99 -> 0",
-          "https://globalteampartners.github.io/virtual-office/ai_store_builder/: 99 -> 0",
-          "https://unityspirit.github.io/virtual-office/: 86 -> 0",
-          "https://unityspirit.github.io/alberta-hub/: 100 -> 0",
-          "https://unityspiritpartners.com/: 100 -> 0",
-          "https://globalai-studio.onrender.com/: 69 -> 0"
-        ]
-      },
       {
         "ts": "2026-12-18T23:41:14Z",
         "local_avg": 98.0,
@@ -508,6 +473,33 @@
       },
       {
         "ts": "2026-12-21T19:17:28Z",
+        "local_avg": 98.0,
+        "live_avg": 0.0,
+        "local_scores": {
+          "index.html": 100,
+          "index_en.html": 99,
+          "ai_store_builder/index.html": 99,
+          "Traffic/index.html": 99,
+          "12_IT_Products/index.html": 98,
+          "AI_Skills_And_Macro_Stabilization/index.html": 94,
+          "globalfilms/index.html": 96,
+          "agents_live/index.html": 99,
+          "Unity_Office_App_Installer.html": 98
+        },
+        "live_scores": {
+          "https://globalteampartners.github.io/virtual-office/": 0,
+          "https://globalteampartners.github.io/virtual-office/index_en.html": 0,
+          "https://globalteampartners.github.io/virtual-office/ai_store_builder/": 0,
+          "https://unityspirit.github.io/virtual-office/": 0,
+          "https://unityspirit.github.io/alberta-hub/": 0,
+          "https://globalplus.tech/": 0,
+          "https://unityspiritpartners.com/": 0,
+          "https://globalai-studio.onrender.com/": 0
+        },
+        "drifts": []
+      },
+      {
+        "ts": "2026-12-22T04:05:33Z",
         "local_avg": 98.0,
         "live_avg": 0.0,
         "local_scores": {
@@ -730,7 +722,7 @@
           "seo-dataforseo",
           "seo-drift"
         ],
-        "details": "Запускается ПЕРВЫМ при старте Windows и каждые 6ч. Последний цикл: 2026-12-21T19:17:37Z. Выполняет 47 on-page проверок, GEO/llms.txt, Schema, Sitemap и Drift."
+        "details": "Запускается ПЕРВЫМ при старте Windows и каждые 6ч. Последний цикл: 2026-12-22T04:05:40Z. Выполняет 47 on-page проверок, GEO/llms.txt, Schema, Sitemap и Drift."
       },
       {
         "id": "agent_cloud",
@@ -1217,7 +1209,7 @@
   },
   "tasks": [
     {
-      "id": "seo-auto-1797880601",
+      "id": "seo-auto-1797912297",
       "source": "seo_autopilot",
       "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
       "url": "",
@@ -1233,10 +1225,32 @@
         "seo-sitemap"
       ],
       "result": "",
-      "updated_at": "2026-12-21T19:16:41Z",
+      "updated_at": "2026-12-22T04:04:57Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
+    },
+    {
+      "id": "seo-auto-1797880601",
+      "source": "seo_autopilot",
+      "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+      "url": "",
+      "project": "SEO-Автопилот (35 скиллов)",
+      "status": "done",
+      "priority": "normal",
+      "agent_id": "agent_seo",
+      "skills": [
+        "seo-audit",
+        "seo-technical",
+        "cro",
+        "copywriting",
+        "seo-sitemap"
+      ],
+      "result": "Local Office SEO maintenance completed (0 updates)",
+      "updated_at": "2026-12-22T04:04:57Z",
+      "user_key": "vlaslav",
+      "user_label": "👑 Власлав (Штаб)",
+      "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
     },
     {
       "id": "seo-auto-1797743322",
@@ -1525,28 +1539,6 @@
       "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
     },
     {
-      "id": "seo-auto-1797468355",
-      "source": "seo_autopilot",
-      "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
-      "url": "",
-      "project": "SEO-Автопилот (35 скиллов)",
-      "status": "done",
-      "priority": "normal",
-      "agent_id": "agent_seo",
-      "skills": [
-        "seo-audit",
-        "seo-technical",
-        "cro",
-        "copywriting",
-        "seo-sitemap"
-      ],
-      "result": "Local Office SEO maintenance completed (0 updates)",
-      "updated_at": "2026-12-17T06:46:06Z",
-      "user_key": "vlaslav",
-      "user_label": "👑 Власлав (Штаб)",
-      "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
-    },
-    {
       "id": "domain:Virtual Office HQ (Primary RU)",
       "source": "seo_domain_health",
       "title": "Virtual Office HQ (Primary RU): SEO 0/100 (HTTP ERR)",
@@ -1562,7 +1554,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-21T19:17:37Z",
+      "updated_at": "2026-12-22T04:05:40Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1583,7 +1575,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-21T19:17:37Z",
+      "updated_at": "2026-12-22T04:05:40Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1605,7 +1597,7 @@
         "seo-ecommerce"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-21T19:17:37Z",
+      "updated_at": "2026-12-22T04:05:40Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1626,7 +1618,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-21T19:17:37Z",
+      "updated_at": "2026-12-22T04:05:40Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1648,7 +1640,7 @@
         "seo-local"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-21T19:17:37Z",
+      "updated_at": "2026-12-22T04:05:40Z",
       "user_key": "alberta",
       "user_label": "💎 Альберта",
       "action_plan_ru": "Трипваер 490 ₽ -> клуб 1M ₽: применить CRO/Copywriting/SEO-Local, подключить ЮKassa/Prodamus и вести работу в едином боте @unitybusinessbot."
@@ -1669,7 +1661,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-21T19:17:37Z",
+      "updated_at": "2026-12-22T04:05:40Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1690,7 +1682,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-21T19:17:37Z",
+      "updated_at": "2026-12-22T04:05:40Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1712,7 +1704,7 @@
         "semrush-competitor-gap"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-21T19:17:37Z",
+      "updated_at": "2026-12-22T04:05:40Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -6311,7 +6303,7 @@
   ],
   "live_feed": [
     {
-      "ts": "2026-12-21T19:17:37Z",
+      "ts": "2026-12-22T04:05:40Z",
       "actor": "Claude SEO-Автопилот",
       "kind": "seo",
       "text": "Выполнен цикл (periodic_6h): локал 98.0/100, домены 0.0/100, задач: 1"
