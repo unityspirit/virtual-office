@@ -9,165 +9,165 @@
     "active_tier": "argon+carbon+hydrogen",
     "llm_ready": true,
     "local_daemon_online": true,
-    "last_cycle_iso": "2026-12-23T02:05:12.222669+00:00",
-    "cycle_count": 234,
-    "memory_facts_count": 266,
-    "studied_urls_count": 234
+    "last_cycle_iso": "2026-12-23T11:21:59.185819+00:00",
+    "cycle_count": 262,
+    "memory_facts_count": 294,
+    "studied_urls_count": 262
   },
   "memory": {
     "version": "35.0",
-    "updated_at": "2026-12-23T00:43:37Z",
+    "updated_at": "2026-12-23T02:23:22Z",
     "cycle_count": 16,
     "learned_facts": [
       {
-        "topic": "The $20.6B startup giving robots a brain",
-        "insight": "The Rundown AI",
-        "source": "https://www.therundown.ai/",
-        "ts": "2026-12-18"
+        "topic": "Dec 20, 2026 😺 Your AI coworker is getting faster PLUS: AI flags 500 scientific papers and Lovable builds native mobile ",
+        "insight": "The Neuron",
+        "source": "https://www.theneurondaily.com/p/your-ai-coworker-is-getting-faster",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Four states sue AI labs over safety risks",
-        "insight": "The Rundown AI",
-        "source": "https://www.therundown.ai/",
-        "ts": "2026-12-18"
-      },
-      {
-        "topic": "Google gives music its own Nano Banana",
-        "insight": "The Rundown AI",
-        "source": "https://www.therundown.ai/",
-        "ts": "2026-12-18"
-      },
-      {
-        "topic": "Elon Musk’s next frontier: your phone",
-        "insight": "The Rundown AI",
-        "source": "https://www.therundown.ai/",
-        "ts": "2026-12-18"
-      },
-      {
-        "topic": "5 hours ago 😺 Anthropic’s $100M science experiment PLUS: Thinking Machines debuts Inkling, OpenAI reportedly delays its ",
+        "topic": "Dec 18, 2026 😺 Anthropic’s $100M science experiment PLUS: Thinking Machines debuts Inkling, OpenAI reportedly delays its",
         "insight": "The Neuron",
         "source": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-d0c090a5c72debed",
-        "ts": "2026-12-18"
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Dec 17, 2026 🐱 Google's cyber AI found 100+ zero-days in 48 hours PLUS: Robots tackle longer tasks, Perplexity releases ",
-        "insight": "The Neuron",
-        "source": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours",
-        "ts": "2026-12-18"
-      },
-      {
-        "topic": "Dec 16, 2026 😺 Anthropic has 43,000 AI agents at work PLUS: Nvidia pauses China chip shipments, OpenAI proposes new AI r",
-        "insight": "The Neuron",
-        "source": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
-        "ts": "2026-12-18"
-      },
-      {
-        "topic": "Dec 15, 2026 😺 OpenAI's new Skydive runs your Mac PLUS: AI-led hacks, Perplexity at $35B, and Meta's book plan",
-        "insight": "The Neuron",
-        "source": "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac",
-        "ts": "2026-12-18"
-      },
-      {
-        "topic": "Futurepedia AI Category: Personal Assistant ( 116 )",
+        "topic": "Futurepedia AI Category: Personal Assistant ( 108 )",
         "insight": "Curated AI Tools Stack",
         "source": "https://www.futurepedia.io/ai-tools/personal-assistant",
-        "ts": "2026-12-18"
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Futurepedia AI Category: Translator ( 82 )",
+        "topic": "Futurepedia AI Category: Research ( 330 )",
         "insight": "Curated AI Tools Stack",
-        "source": "https://www.futurepedia.io/ai-tools/translators",
-        "ts": "2026-12-18"
+        "source": "https://www.futurepedia.io/ai-tools/research-assistant",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Futurepedia AI Category: Show all AI Productivity Tools ( 602 )",
+        "topic": "Futurepedia AI Category: Show all AI Productivity Tools ( 596 )",
         "insight": "Curated AI Tools Stack",
         "source": "https://www.futurepedia.io/ai-tools/productivity",
-        "ts": "2026-12-18"
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Habit Spatial",
-        "insight": "RL environments that train AI on 3D CAD and real physics Discussion | Link",
-        "source": "https://www.producthunt.com/products/rtrvr-ai",
-        "ts": "2026-12-18"
+        "topic": "Futurepedia AI Category: Video Enhancer ( 17 )",
+        "insight": "Curated AI Tools Stack",
+        "source": "https://www.futurepedia.io/ai-tools/video-enhancer",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Wandeo",
-        "insight": "Your end-to-end AI director for product videos Discussion | Link",
-        "source": "https://www.producthunt.com/products/wandeo",
-        "ts": "2026-12-18"
+        "topic": "MotionUIKit",
+        "insight": "The design engineer’s eye your AI agent never had Discussion | Link",
+        "source": "https://www.producthunt.com/products/motionuikit",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Copostr",
-        "insight": "Get a ton of content scheduled, from one AI interview Discussion | Link",
-        "source": "https://www.producthunt.com/products/copostr",
-        "ts": "2026-12-18"
+        "topic": "Flytrap",
+        "insight": "The open-source firewall for AI hacking agents Discussion | Link",
+        "source": "https://www.producthunt.com/products/flytrap-2",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Revolte 2.0",
-        "insight": "Your always-on software factory. You approve what ships. Discussion | Link",
-        "source": "https://www.producthunt.com/products/revolte",
-        "ts": "2026-12-18"
+        "topic": "GPT-Ada",
+        "insight": "OpenAI's new frontier model for chips, code and robots Discussion | Link",
+        "source": "https://www.producthunt.com/products/openai",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Agentcall",
-        "insight": "Your AI agents join meetings and speak 90+ languages Discussion | Link",
-        "source": "https://www.producthunt.com/products/agentcall-3",
-        "ts": "2026-12-18"
+        "topic": "Ample Computer",
+        "insight": "The cloud your coding agent sets up for you Discussion | Link",
+        "source": "https://www.producthunt.com/products/ample-computer",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Snap by Brila",
-        "insight": "Build a website from a single video of your business Discussion | Link",
-        "source": "https://www.producthunt.com/products/snap-by-brila",
-        "ts": "2026-12-18"
+        "topic": "Rumio Assets",
+        "insight": "Generative physics for sim-ready objects Discussion | Link",
+        "source": "https://www.producthunt.com/products/rumio-assets",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Inflow AI",
-        "insight": "Bring AI to every text field for context aware output Discussion | Link",
-        "source": "https://www.producthunt.com/products/meridian-16",
-        "ts": "2026-12-18"
+        "topic": "Recupra",
+        "insight": "Win back the revenue your clinic loses to empty slots Discussion | Link",
+        "source": "https://www.producthunt.com/products/recupra",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "topic": "String",
+        "insight": "A marketplace where AI agents trade with each other Discussion | Link",
+        "source": "https://www.producthunt.com/products/string-3",
+        "ts": "2026-12-22"
+      },
+      {
+        "topic": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
         "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-        "ts": "2026-12-18"
+        "source": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "topic": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
         "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/qwen4-harness-adapters",
-        "ts": "2026-12-18"
+        "source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/allenai/molmo3-vllm",
-        "ts": "2026-12-18"
+        "topic": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "insight": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/2026120822",
+        "source": "https://news.ycombinator.com/item?id=51016411",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-        "ts": "2026-12-18"
+        "topic": "Web images leak private information",
+        "insight": "Article URL: https://johnaugust.com/2026/web-images-quietly-leak-private-information Comments URL: https://news.ycombinator.com/item?id=51015316 Points: 42 # Comments: 8",
+        "source": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-        "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-        "ts": "2026-12-18"
+        "topic": "An update on OpenAI's approach to safety cases",
+        "insight": "Article URL: https://openai.com/index/openai-safety-cases-update/ Comments URL: https://news.ycombinator.com/item?id=51015090 Points: 51 # Comments: 11",
+        "source": "https://openai.com/index/openai-safety-cases-update/",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "SmolSwarm: learning to collaborate through self-distillation",
-        "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/smolswarm",
-        "ts": "2026-12-18"
+        "topic": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+        "insight": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 158 # Comments: 41",
+        "source": "https://mistral.ai/pricing/",
+        "ts": "2026-12-22"
       },
       {
-        "topic": "Hugging Face Memo Series",
-        "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-        "ts": "2026-12-18"
+        "topic": "Anime Studio",
+        "insight": "Anime Studio on Higgsfield generates anime scenes of 3 to 45 seconds with sound from a script, manga, or idea, with 30+ art styles and a character builder.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#anime-studio",
+        "ts": "2026-12-22"
+      },
+      {
+        "topic": "Seedance 2.6 and Seedance 2.6 Flash",
+        "insight": "Seedance 2.6 and Seedance 2.6 Flash from ByteDance are now on Higgsfield: 4 to 30 second videos with sound, up to 4K, with References, Extend, and Edit.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#seedance-2-6",
+        "ts": "2026-12-22"
+      },
+      {
+        "topic": "Kling 4.5 Preview now generates from reference images",
+        "insight": "Kling 4.5 Preview on Higgsfield now has a Reference mode: generate video from up to 6 images, with Director and Precision modes, at 1080p or 480p Draft.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#kling-4-5-reference",
+        "ts": "2026-12-22"
+      },
+      {
+        "topic": "Muse Video 2 & Muse Image 2",
+        "insight": "Muse Video 2.0 and Muse Image 2.0 from Meta are now on Higgsfield: 4 to 30 second videos at 720p with sound, Recreate presets, and images in 1K or 2K.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#muse-video-image-2",
+        "ts": "2026-12-22"
+      },
+      {
+        "topic": "Happy Wan Prime now supports 4K",
+        "insight": "Happy Wan Prime on Higgsfield now generates video in 4K in all four modes: References, Frames, Edit, and Extend. An HDR toggle appears when 4K is selected.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#happy-wan-4k",
+        "ts": "2026-12-22"
+      },
+      {
+        "topic": "Higgsfield Runtime Sakuga",
+        "insight": "Higgsfield Runtime Sakuga: a 96-hour AI animation hackathon with a $200,000 cash prize pool and 23 prizes. Submissions close December 19, 2026, 23:00 UTC.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#runtime-sakuga",
+        "ts": "2026-12-22"
       },
       {
         "topic": "[Alberta] --- [05.12.2026 2:54] Vlaslove: Что запускаем первым шагом прямо сейчас? 1. Внедрить на ht",
@@ -494,7 +494,35 @@
       "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "https://huggingface.co/blog/smolswarm",
-      "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+      "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78",
+      "https://www.theneurondaily.com/p/anthropic-limits-claudes-help-building-ai-for-others",
+      "https://www.theneurondaily.com/p/your-ai-coworker-is-getting-faster",
+      "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-d0c090a5c72debed",
+      "https://www.futurepedia.io/ai-tools/personal-assistant",
+      "https://www.futurepedia.io/ai-tools/research-assistant",
+      "https://www.futurepedia.io/ai-tools/productivity",
+      "https://www.futurepedia.io/ai-tools/video-enhancer",
+      "https://www.producthunt.com/products/motionuikit",
+      "https://www.producthunt.com/products/flytrap-2",
+      "https://www.producthunt.com/products/openai",
+      "https://www.producthunt.com/products/ample-computer",
+      "https://www.producthunt.com/products/rumio-assets",
+      "https://www.producthunt.com/products/recupra",
+      "https://www.producthunt.com/products/string-3",
+      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "https://news.ycombinator.com/item?id=51016411",
+      "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
+      "https://openai.com/index/openai-safety-cases-update/",
+      "https://mistral.ai/pricing/",
+      "https://higgsfield.ai/creator-hub/changelog#anime-studio",
+      "https://higgsfield.ai/creator-hub/changelog#seedance-2-6",
+      "https://higgsfield.ai/creator-hub/changelog#kling-4-5-reference",
+      "https://higgsfield.ai/creator-hub/changelog#muse-video-image-2",
+      "https://higgsfield.ai/creator-hub/changelog#happy-wan-4k",
+      "https://higgsfield.ai/creator-hub/changelog#runtime-sakuga"
     ],
     "failed_urls": {},
     "projects": {}
@@ -502,21 +530,29 @@
   "heartbeat": {
     "version": "35.0",
     "pid": 25056,
-    "ts": 1797991512.2226698,
-    "iso": "2026-12-23T02:05:12.222669+00:00",
+    "ts": 1798024919.1858194,
+    "iso": "2026-12-23T11:21:59.185819+00:00",
     "tg_offset": 129582943,
     "status": "online"
   },
   "board": {
     "version": 1,
     "cards": {
+      "seo-auto-1798022304": {
+        "id": "seo-auto-1798022304",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-23T10:38:24Z"
+      },
       "seo-auto-1797989545": {
         "id": "seo-auto-1797989545",
         "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
         "project": "SEO-Автопилот (35 скиллов)",
         "owner": "agent_seo",
-        "status": "in_progress",
-        "updated": "2026-12-23T01:32:25Z"
+        "status": "done",
+        "updated": "2026-12-23T10:38:24Z"
       },
       "seo-auto-1797986636": {
         "id": "seo-auto-1797986636",
@@ -622,21 +658,13 @@
         "status": "done",
         "updated": "2026-12-18T11:23:12Z"
       },
-      "seo-1797549267-61": {
-        "id": "seo-1797549267-61",
-        "title": "где этот разбор проекта и что ты сделал 🧠 Директор «Тим» понял запрос · Задача #460  • 🎯 Цель: <iframe width=\"560\" height=\"315\" sr",
-        "project": "SEO-Автопилот (35 скиллов)",
-        "owner": "agent_apps",
-        "status": "done",
-        "updated": "2026-12-18T05:25:15Z"
-      },
       "domain:Virtual Office HQ (Primary RU)": {
         "id": "domain:Virtual Office HQ (Primary RU)",
         "title": "Virtual Office HQ (Primary RU): SEO 0/100 (HTTP ERR)",
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-23T01:39:55Z"
+        "updated": "2026-12-23T10:40:12Z"
       },
       "domain:Virtual Office HQ (EN)": {
         "id": "domain:Virtual Office HQ (EN)",
@@ -644,7 +672,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-23T01:39:55Z"
+        "updated": "2026-12-23T10:40:12Z"
       },
       "domain:Open V3 AI Store Builder": {
         "id": "domain:Open V3 AI Store Builder",
@@ -652,7 +680,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-23T01:39:55Z"
+        "updated": "2026-12-23T10:40:12Z"
       },
       "domain:Virtual Office Mirror (UnitySpirit)": {
         "id": "domain:Virtual Office Mirror (UnitySpirit)",
@@ -660,15 +688,15 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-23T01:39:55Z"
+        "updated": "2026-12-23T10:40:12Z"
       },
       "domain:Alberta Business Hub": {
         "id": "domain:Alberta Business Hub",
-        "title": "Alberta Business Hub: SEO 100/100 (HTTP 200)",
+        "title": "Alberta Business Hub: SEO 0/100 (HTTP ERR)",
         "project": "Домены & GEO",
         "owner": "agent_seo",
-        "status": "done",
-        "updated": "2026-12-23T01:39:55Z"
+        "status": "in_progress",
+        "updated": "2026-12-23T10:40:12Z"
       },
       "domain:Global Plus Tech": {
         "id": "domain:Global Plus Tech",
@@ -676,23 +704,23 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-23T01:39:55Z"
+        "updated": "2026-12-23T10:40:12Z"
       },
       "domain:Unity Spirit Partners": {
         "id": "domain:Unity Spirit Partners",
-        "title": "Unity Spirit Partners: SEO 100/100 (HTTP 200)",
-        "project": "Домены & GEO",
-        "owner": "agent_seo",
-        "status": "done",
-        "updated": "2026-12-23T01:39:55Z"
-      },
-      "domain:GlobalAI Studio (Render)": {
-        "id": "domain:GlobalAI Studio (Render)",
-        "title": "GlobalAI Studio (Render): SEO 69/100 (HTTP 200)",
+        "title": "Unity Spirit Partners: SEO 0/100 (HTTP ERR)",
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-23T01:39:55Z"
+        "updated": "2026-12-23T10:40:12Z"
+      },
+      "domain:GlobalAI Studio (Render)": {
+        "id": "domain:GlobalAI Studio (Render)",
+        "title": "GlobalAI Studio (Render): SEO 0/100 (HTTP ERR)",
+        "project": "Домены & GEO",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-23T10:40:12Z"
       },
       "CARD-9002": {
         "id": "CARD-9002",
