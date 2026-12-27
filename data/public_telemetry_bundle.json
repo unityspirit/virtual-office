@@ -9,7 +9,7 @@
     "active_tier": "argon+carbon+hydrogen",
     "llm_ready": true,
     "local_daemon_online": true,
-    "last_cycle_iso": "2026-12-27T10:07:01.340777+00:00",
+    "last_cycle_iso": "2026-12-27T13:54:47.462811+00:00",
     "cycle_count": 262,
     "memory_facts_count": 294,
     "studied_urls_count": 262
@@ -530,21 +530,29 @@
   "heartbeat": {
     "version": "35.0",
     "pid": 25056,
-    "ts": 1798366021.3407772,
-    "iso": "2026-12-27T10:07:01.340777+00:00",
+    "ts": 1798379687.4628115,
+    "iso": "2026-12-27T13:54:47.462811+00:00",
     "tg_offset": 129582943,
     "status": "online"
   },
   "board": {
     "version": 1,
     "cards": {
+      "seo-auto-1798378732": {
+        "id": "seo-auto-1798378732",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-27T13:38:52Z"
+      },
       "seo-auto-1798356718": {
         "id": "seo-auto-1798356718",
         "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
         "project": "SEO-Автопилот (35 скиллов)",
         "owner": "agent_seo",
-        "status": "in_progress",
-        "updated": "2026-12-27T07:31:58Z"
+        "status": "done",
+        "updated": "2026-12-27T13:38:52Z"
       },
       "seo-auto-1798335124": {
         "id": "seo-auto-1798335124",
@@ -650,21 +658,13 @@
         "status": "done",
         "updated": "2026-12-19T02:00:21Z"
       },
-      "seo-auto-1797637179": {
-        "id": "seo-auto-1797637179",
-        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
-        "project": "SEO-Автопилот (35 скиллов)",
-        "owner": "agent_seo",
-        "status": "done",
-        "updated": "2026-12-19T01:55:21Z"
-      },
       "domain:Virtual Office HQ (Primary RU)": {
         "id": "domain:Virtual Office HQ (Primary RU)",
         "title": "Virtual Office HQ (Primary RU): SEO 100/100 (HTTP 200)",
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T07:35:15Z"
+        "updated": "2026-12-27T13:42:00Z"
       },
       "domain:Virtual Office HQ (EN)": {
         "id": "domain:Virtual Office HQ (EN)",
@@ -672,7 +672,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T07:35:15Z"
+        "updated": "2026-12-27T13:42:00Z"
       },
       "domain:Open V3 AI Store Builder": {
         "id": "domain:Open V3 AI Store Builder",
@@ -680,7 +680,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T07:35:15Z"
+        "updated": "2026-12-27T13:42:00Z"
       },
       "domain:Virtual Office Mirror (UnitySpirit)": {
         "id": "domain:Virtual Office Mirror (UnitySpirit)",
@@ -688,7 +688,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T07:35:15Z"
+        "updated": "2026-12-27T13:42:00Z"
       },
       "domain:Alberta Business Hub": {
         "id": "domain:Alberta Business Hub",
@@ -696,7 +696,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T07:35:15Z"
+        "updated": "2026-12-27T13:42:00Z"
       },
       "domain:Global Plus Tech": {
         "id": "domain:Global Plus Tech",
@@ -704,7 +704,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-27T07:35:15Z"
+        "updated": "2026-12-27T13:42:00Z"
       },
       "domain:Unity Spirit Partners": {
         "id": "domain:Unity Spirit Partners",
@@ -712,7 +712,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T07:35:15Z"
+        "updated": "2026-12-27T13:42:00Z"
       },
       "domain:GlobalAI Studio (Render)": {
         "id": "domain:GlobalAI Studio (Render)",
@@ -720,7 +720,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-27T07:35:15Z"
+        "updated": "2026-12-27T13:42:00Z"
       },
       "CARD-9002": {
         "id": "CARD-9002",
