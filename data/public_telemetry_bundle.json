@@ -9,177 +9,165 @@
     "active_tier": "argon+carbon+hydrogen",
     "llm_ready": true,
     "local_daemon_online": true,
-    "last_cycle_iso": "2026-12-27T19:17:33.760354+00:00",
-    "cycle_count": 262,
-    "memory_facts_count": 294,
-    "studied_urls_count": 262
+    "last_cycle_iso": "2026-12-29T19:37:55.902559+00:00",
+    "cycle_count": 299,
+    "memory_facts_count": 333,
+    "studied_urls_count": 299
   },
   "memory": {
     "version": "35.0",
-    "updated_at": "2026-12-27T16:31:59Z",
-    "cycle_count": 19,
+    "updated_at": "2026-12-29T19:22:32Z",
+    "cycle_count": 20,
     "learned_facts": [
       {
-        "topic": "Dec 20, 2026 😺 Your AI coworker is getting faster PLUS: AI flags 500 scientific papers and Lovable builds native mobile ",
-        "insight": "The Neuron",
-        "source": "https://www.theneurondaily.com/p/your-ai-coworker-is-getting-faster",
-        "ts": "2026-12-22"
-      },
-      {
-        "topic": "Dec 18, 2026 😺 Anthropic’s $100M science experiment PLUS: Thinking Machines debuts Inkling, OpenAI reportedly delays its",
-        "insight": "The Neuron",
-        "source": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-d0c090a5c72debed",
-        "ts": "2026-12-22"
-      },
-      {
-        "topic": "Futurepedia AI Category: Personal Assistant ( 108 )",
+        "topic": "Futurepedia AI Category: Presentations ( 32 )",
         "insight": "Curated AI Tools Stack",
-        "source": "https://www.futurepedia.io/ai-tools/personal-assistant",
-        "ts": "2026-12-22"
+        "source": "https://www.futurepedia.io/ai-tools/presentations",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Futurepedia AI Category: Research ( 330 )",
-        "insight": "Curated AI Tools Stack",
-        "source": "https://www.futurepedia.io/ai-tools/research-assistant",
-        "ts": "2026-12-22"
-      },
-      {
-        "topic": "Futurepedia AI Category: Show all AI Productivity Tools ( 596 )",
+        "topic": "Futurepedia AI Category: Show all AI Productivity Tools ( 583 )",
         "insight": "Curated AI Tools Stack",
         "source": "https://www.futurepedia.io/ai-tools/productivity",
-        "ts": "2026-12-22"
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Futurepedia AI Category: Video Enhancer ( 17 )",
+        "topic": "Futurepedia AI Category: Video Enhancer ( 16 )",
         "insight": "Curated AI Tools Stack",
         "source": "https://www.futurepedia.io/ai-tools/video-enhancer",
-        "ts": "2026-12-22"
+        "ts": "2026-12-29"
       },
       {
-        "topic": "MotionUIKit",
-        "insight": "The design engineer’s eye your AI agent never had Discussion | Link",
-        "source": "https://www.producthunt.com/products/motionuikit",
-        "ts": "2026-12-22"
+        "topic": "Futurepedia AI Category: Video Editing ( 97 )",
+        "insight": "Curated AI Tools Stack",
+        "source": "https://www.futurepedia.io/ai-tools/video-editing",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Flytrap",
-        "insight": "The open-source firewall for AI hacking agents Discussion | Link",
-        "source": "https://www.producthunt.com/products/flytrap-2",
-        "ts": "2026-12-22"
+        "topic": "TinyASR by Telegram",
+        "insight": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
+        "source": "https://www.producthunt.com/products/telegram-messenger",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "GPT-Ada",
-        "insight": "OpenAI's new frontier model for chips, code and robots Discussion | Link",
-        "source": "https://www.producthunt.com/products/openai",
-        "ts": "2026-12-22"
+        "topic": "Claude Saved Logins",
+        "insight": "Let Claude sign in to websites and keep working for you Discussion | Link",
+        "source": "https://www.producthunt.com/products/claude",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Ample Computer",
-        "insight": "The cloud your coding agent sets up for you Discussion | Link",
-        "source": "https://www.producthunt.com/products/ample-computer",
-        "ts": "2026-12-22"
+        "topic": "Cloudy",
+        "insight": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link",
+        "source": "https://www.producthunt.com/products/cloudy-7",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Rumio Assets",
-        "insight": "Generative physics for sim-ready objects Discussion | Link",
-        "source": "https://www.producthunt.com/products/rumio-assets",
-        "ts": "2026-12-22"
+        "topic": "Vessel",
+        "insight": "The fastest React framework Discussion | Link",
+        "source": "https://www.producthunt.com/products/vessel-10",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Recupra",
-        "insight": "Win back the revenue your clinic loses to empty slots Discussion | Link",
-        "source": "https://www.producthunt.com/products/recupra",
-        "ts": "2026-12-22"
+        "topic": "Mito Upload Your Existing Labs",
+        "insight": "Upload your last labs, get a cheaper retest plan Discussion | Link",
+        "source": "https://www.producthunt.com/products/mito-health",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "String",
-        "insight": "A marketplace where AI agents trade with each other Discussion | Link",
-        "source": "https://www.producthunt.com/products/string-3",
-        "ts": "2026-12-22"
+        "topic": "Step Code",
+        "insight": "StepFun’s coding agent for long-running tasks Discussion | Link",
+        "source": "https://www.producthunt.com/products/step-3-5-flash",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-        "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-        "ts": "2026-12-22"
+        "topic": "Trinkets",
+        "insight": "Tiny animated SVG illustrations Discussion | Link",
+        "source": "https://www.producthunt.com/products/trinkets",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-        "insight": "Hugging Face Blog",
-        "source": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-        "ts": "2026-12-22"
+        "topic": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+        "insight": "Article URL: https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability Comments URL: https://news.ycombinator.com/item?id=51108219 Points: 7 # Comments: 0",
+        "source": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-        "insight": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/2026120822",
-        "source": "https://news.ycombinator.com/item?id=51016411",
-        "ts": "2026-12-22"
+        "topic": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+        "insight": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 77 # Comments: 37",
+        "source": "https://osano.ai/words/anthropic-is-evil",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Web images leak private information",
-        "insight": "Article URL: https://johnaugust.com/2026/web-images-quietly-leak-private-information Comments URL: https://news.ycombinator.com/item?id=51015316 Points: 42 # Comments: 8",
-        "source": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
-        "ts": "2026-12-22"
+        "topic": "TSMC is looking to raise prices by 5% to 10% next year",
+        "insight": "Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/ Comments URL: https://news.ycombinator.com/item?id=51106320 Points: 53 # Comments: 9",
+        "source": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "An update on OpenAI's approach to safety cases",
-        "insight": "Article URL: https://openai.com/index/openai-safety-cases-update/ Comments URL: https://news.ycombinator.com/item?id=51015090 Points: 51 # Comments: 11",
-        "source": "https://openai.com/index/openai-safety-cases-update/",
-        "ts": "2026-12-22"
+        "topic": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "insight": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 19 # Comments: 0",
+        "source": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-        "insight": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 158 # Comments: 41",
-        "source": "https://mistral.ai/pricing/",
-        "ts": "2026-12-22"
+        "topic": "Building language models from scratch [video]",
+        "insight": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 121 # Comments: 13",
+        "source": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Anime Studio",
-        "insight": "Anime Studio on Higgsfield generates anime scenes of 3 to 45 seconds with sound from a script, manga, or idea, with 30+ art styles and a character builder.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#anime-studio",
-        "ts": "2026-12-22"
+        "topic": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "insight": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 272 # Comments: 71",
+        "source": "https://github.com/simeronAI/marlin",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Seedance 2.6 and Seedance 2.6 Flash",
-        "insight": "Seedance 2.6 and Seedance 2.6 Flash from ByteDance are now on Higgsfield: 4 to 30 second videos with sound, up to 4K, with References, Extend, and Edit.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#seedance-2-6",
-        "ts": "2026-12-22"
+        "topic": "Be careful, you cannot trust vibe coded projects even if they are open source",
+        "insight": "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html Comments URL: https://news.ycombinator.com/item?id=51104927 Points: 191 # Comments: 146",
+        "source": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Kling 4.5 Preview now generates from reference images",
-        "insight": "Kling 4.5 Preview on Higgsfield now has a Reference mode: generate video from up to 6 images, with Director and Precision modes, at 1080p or 480p Draft.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#kling-4-5-reference",
-        "ts": "2026-12-22"
+        "topic": "Higgsfield Genkai",
+        "insight": "Higgsfield Genkai converts a regular video into anime with impact frames, speed lines, and fast cuts. Output up to 44 seconds, at 480p or 1080p.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#genkai",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Muse Video 2 & Muse Image 2",
-        "insight": "Muse Video 2.0 and Muse Image 2.0 from Meta are now on Higgsfield: 4 to 30 second videos at 720p with sound, Recreate presets, and images in 1K or 2K.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#muse-video-image-2",
-        "ts": "2026-12-22"
+        "topic": "Higgsfield MCP 3.0",
+        "insight": "Higgsfield MCP 3.0 for Claude and ChatGPT adds video editing in the chat, 3D models, music up to 10 minutes, image layers, and shared memory.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#mcp-3-0",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Happy Wan Prime now supports 4K",
-        "insight": "Happy Wan Prime on Higgsfield now generates video in 4K in all four modes: References, Frames, Edit, and Extend. An HDR toggle appears when 4K is selected.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#happy-wan-4k",
-        "ts": "2026-12-22"
+        "topic": "Arena Zero Contest",
+        "insight": "Arena Zero Contest on Higgsfield: make a 5 to 15 minute episode in the world of the series for a $50,000 Grand Prix. Submissions close January 6, 2027.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#arena-zero-contest",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "Higgsfield Runtime Sakuga",
-        "insight": "Higgsfield Runtime Sakuga: a 96-hour AI animation hackathon with a $200,000 cash prize pool and 23 prizes. Submissions close December 19, 2026, 23:00 UTC.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#runtime-sakuga",
-        "ts": "2026-12-22"
+        "topic": "Sound Effects",
+        "insight": "Sound Effects, a Higgsfield skill for Supercomputer and MCP, adds synced ambience and action sounds to a finished video and lists them with timestamps.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#sound-effects-skill",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "[Alberta] --- [05.12.2026 2:54] Vlaslove: Что запускаем первым шагом прямо сейчас? 1. Внедрить на ht",
-        "insight": "--- [05.12.2026 2:54] Vlaslove: Что запускаем первым шагом прямо сейчас? 1. Внедрить на https://globalai-studio.onrender.com агентские страницы /pricing.md + /llms.txt (как у Higgsfield) и применить S: Shlomo (@MShlomoN), приветствую! На св",
-        "source": "self_learning",
-        "ts": "2026-12-08T23:41:51Z"
+        "topic": "FLUX.3 Upscaler now handles clips up to 60 seconds",
+        "insight": "FLUX.3 Upscaler on Higgsfield now handles videos up to 60 seconds, keeps the source frame rate up to 30 fps, and upscales up to 5x, from 480p to 4K.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#flux-3-upscaler-60-seconds",
+        "ts": "2026-12-29"
       },
       {
-        "topic": "[Alberta] давай делай! — контекст: --- [05.12.2026 2:54] Vlaslove: Что запускаем первым шагом прямо ",
-        "insight": "Директор понял, что нужно продолжить выполнение текущей задачи по проекту Alberta и приступить к реализации первого шага.: Shlomo (@MShlomoN), приветствую! На связи Аршак, твой Личный ИИ-Директор. По ссылке `https://globalai-studio.onrender",
-        "source": "self_learning",
-        "ts": "2026-12-10T12:11:46Z"
+        "topic": "Claude Opus 5.6 and Claude Sonnet 5.6",
+        "insight": "Claude Opus 5.6 and Claude Sonnet 5.6 from Anthropic are now in Higgsfield Supercomputer: Opus for complex code and design, Sonnet for everyday tasks.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#claude-opus-5-6-sonnet-5-6",
+        "ts": "2026-12-29"
+      },
+      {
+        "topic": "Higgsfield Arena adds a Code to Video (LLM) category",
+        "insight": "Higgsfield Arena adds Code to Video (LLM): a blind ranking of language models by videos they make with code, across three subcategories. Sign in to vote.",
+        "source": "https://higgsfield.ai/creator-hub/changelog#arena-code-to-video-llm",
+        "ts": "2026-12-29"
       },
       {
         "topic": "[Главный Штаб] <iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/cKiE3TNNPxY?si=hHOnKn0",
@@ -258,6 +246,18 @@
         "insight": "Урок: использовать PromptMaster для автозапуска",
         "source": "self_learning",
         "ts": "2026-12-21T20:08:26Z"
+      },
+      {
+        "topic": "[Traffic] How to make money with ai agents????",
+        "insight": "Провести исследование стратегий монетизации ИИ-агентов на основе доступных данных.: Greetings, `@true1team`! **Tim** here, Personal AI Director at Global Spirit Group (Traffic Division, Task #483). Here is the exact first-principles monetiz",
+        "source": "self_learning",
+        "ts": "2026-12-29T19:23:58Z"
+      },
+      {
+        "topic": "[Traffic] 4 open-source projects that proved the community can do it better than the original develo",
+        "insight": "4 open-source projects that proved the community can do it better than the original developers https://share.google/Pudq26xu031vu3sCU: Greeting `@true1team`! **Tim** here, Personal AI Director at Global Spirit Group (Traffic Contour, Task #",
+        "source": "self_learning",
+        "ts": "2026-12-29T19:24:02Z"
       }
     ],
     "studied_urls": [
@@ -522,7 +522,44 @@
       "https://higgsfield.ai/creator-hub/changelog#kling-4-5-reference",
       "https://higgsfield.ai/creator-hub/changelog#muse-video-image-2",
       "https://higgsfield.ai/creator-hub/changelog#happy-wan-4k",
-      "https://higgsfield.ai/creator-hub/changelog#runtime-sakuga"
+      "https://higgsfield.ai/creator-hub/changelog#runtime-sakuga",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check",
+      "https://www.theneurondaily.com/p/ai-is-now-prompting-you",
+      "https://www.theneurondaily.com/p/your-first-job-might-be-managing-ai",
+      "https://www.theneurondaily.com/p/december-24-thursday-the-neuron-daily",
+      "https://www.theneurondaily.com/p/200-ai-agents-built-a-model",
+      "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78",
+      "https://www.futurepedia.io/ai-tools/personal-assistant",
+      "https://www.futurepedia.io/ai-tools/research-assistant",
+      "https://www.futurepedia.io/ai-tools/translators",
+      "https://www.futurepedia.io/ai-tools/presentations",
+      "https://www.futurepedia.io/ai-tools/productivity",
+      "https://www.futurepedia.io/ai-tools/video-enhancer",
+      "https://www.futurepedia.io/ai-tools/video-editing",
+      "https://www.producthunt.com/products/telegram-messenger",
+      "https://www.producthunt.com/products/claude",
+      "https://www.producthunt.com/products/cloudy-7",
+      "https://www.producthunt.com/products/vessel-10",
+      "https://www.producthunt.com/products/mito-health",
+      "https://www.producthunt.com/products/step-3-5-flash",
+      "https://www.producthunt.com/products/trinkets",
+      "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "https://osano.ai/words/anthropic-is-evil",
+      "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+      "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "https://github.com/simeronAI/marlin",
+      "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "https://higgsfield.ai/creator-hub/changelog#genkai",
+      "https://higgsfield.ai/creator-hub/changelog#mcp-3-0",
+      "https://higgsfield.ai/creator-hub/changelog#arena-zero-contest",
+      "https://higgsfield.ai/creator-hub/changelog#sound-effects-skill",
+      "https://higgsfield.ai/creator-hub/changelog#flux-3-upscaler-60-seconds",
+      "https://higgsfield.ai/creator-hub/changelog#claude-opus-5-6-sonnet-5-6",
+      "https://higgsfield.ai/creator-hub/changelog#arena-code-to-video-llm"
     ],
     "failed_urls": {},
     "projects": {}
@@ -530,21 +567,29 @@
   "heartbeat": {
     "version": "35.0",
     "pid": 25056,
-    "ts": 1798399053.7603543,
-    "iso": "2026-12-27T19:17:33.760354+00:00",
-    "tg_offset": 129582943,
+    "ts": 1798573075.9025593,
+    "iso": "2026-12-29T19:37:55.902559+00:00",
+    "tg_offset": 129582949,
     "status": "online"
   },
   "board": {
     "version": 1,
     "cards": {
+      "seo-auto-1798572147": {
+        "id": "seo-auto-1798572147",
+        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+        "project": "SEO-Автопилот (35 скиллов)",
+        "owner": "agent_seo",
+        "status": "in_progress",
+        "updated": "2026-12-29T19:22:27Z"
+      },
       "seo-auto-1798378732": {
         "id": "seo-auto-1798378732",
         "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
         "project": "SEO-Автопилот (35 скиллов)",
         "owner": "agent_seo",
-        "status": "in_progress",
-        "updated": "2026-12-27T13:38:52Z"
+        "status": "done",
+        "updated": "2026-12-29T19:22:27Z"
       },
       "seo-auto-1798356718": {
         "id": "seo-auto-1798356718",
@@ -650,21 +695,13 @@
         "status": "done",
         "updated": "2026-12-19T06:31:34Z"
       },
-      "seo-auto-1797645321": {
-        "id": "seo-auto-1797645321",
-        "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
-        "project": "SEO-Автопилот (35 скиллов)",
-        "owner": "agent_seo",
-        "status": "done",
-        "updated": "2026-12-19T02:00:21Z"
-      },
       "domain:Virtual Office HQ (Primary RU)": {
         "id": "domain:Virtual Office HQ (Primary RU)",
         "title": "Virtual Office HQ (Primary RU): SEO 100/100 (HTTP 200)",
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T13:42:00Z"
+        "updated": "2026-12-29T19:25:57Z"
       },
       "domain:Virtual Office HQ (EN)": {
         "id": "domain:Virtual Office HQ (EN)",
@@ -672,7 +709,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T13:42:00Z"
+        "updated": "2026-12-29T19:25:57Z"
       },
       "domain:Open V3 AI Store Builder": {
         "id": "domain:Open V3 AI Store Builder",
@@ -680,7 +717,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T13:42:00Z"
+        "updated": "2026-12-29T19:25:57Z"
       },
       "domain:Virtual Office Mirror (UnitySpirit)": {
         "id": "domain:Virtual Office Mirror (UnitySpirit)",
@@ -688,7 +725,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T13:42:00Z"
+        "updated": "2026-12-29T19:25:57Z"
       },
       "domain:Alberta Business Hub": {
         "id": "domain:Alberta Business Hub",
@@ -696,7 +733,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T13:42:00Z"
+        "updated": "2026-12-29T19:25:57Z"
       },
       "domain:Global Plus Tech": {
         "id": "domain:Global Plus Tech",
@@ -704,7 +741,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-27T13:42:00Z"
+        "updated": "2026-12-29T19:25:57Z"
       },
       "domain:Unity Spirit Partners": {
         "id": "domain:Unity Spirit Partners",
@@ -712,7 +749,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "done",
-        "updated": "2026-12-27T13:42:00Z"
+        "updated": "2026-12-29T19:25:57Z"
       },
       "domain:GlobalAI Studio (Render)": {
         "id": "domain:GlobalAI Studio (Render)",
@@ -720,7 +757,7 @@
         "project": "Домены & GEO",
         "owner": "agent_seo",
         "status": "in_progress",
-        "updated": "2026-12-27T13:42:00Z"
+        "updated": "2026-12-29T19:25:57Z"
       },
       "CARD-9002": {
         "id": "CARD-9002",
