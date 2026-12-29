@@ -1,6 +1,6 @@
 {
   "schema_version": "34.7",
-  "generated_at": "2026-12-27T13:42:12Z",
+  "generated_at": "2026-12-29T19:26:01Z",
   "repos": {
     "primary": "GlobalTeamPartners/remote-agents-control",
     "mirror": "unityspirit/remote-agents-control"
@@ -241,7 +241,7 @@
     "tasks_done": 229
   },
   "seo_health": {
-    "last_run_iso": "2026-12-27T13:42:00Z",
+    "last_run_iso": "2026-12-29T19:25:57Z",
     "trigger": "periodic_6h",
     "domains": [
       {
@@ -294,33 +294,6 @@
       }
     ],
     "drift_runs": [
-      {
-        "ts": "2026-12-22T10:06:42Z",
-        "local_avg": 98.0,
-        "live_avg": 81.6,
-        "local_scores": {
-          "index.html": 100,
-          "index_en.html": 99,
-          "ai_store_builder/index.html": 99,
-          "Traffic/index.html": 99,
-          "12_IT_Products/index.html": 98,
-          "AI_Skills_And_Macro_Stabilization/index.html": 94,
-          "globalfilms/index.html": 96,
-          "agents_live/index.html": 99,
-          "Unity_Office_App_Installer.html": 98
-        },
-        "live_scores": {
-          "https://globalteampartners.github.io/virtual-office/": 100,
-          "https://globalteampartners.github.io/virtual-office/index_en.html": 99,
-          "https://globalteampartners.github.io/virtual-office/ai_store_builder/": 99,
-          "https://unityspirit.github.io/virtual-office/": 86,
-          "https://unityspirit.github.io/alberta-hub/": 100,
-          "https://globalplus.tech/": 0,
-          "https://unityspiritpartners.com/": 100,
-          "https://globalai-studio.onrender.com/": 69
-        },
-        "drifts": []
-      },
       {
         "ts": "2026-12-23T00:52:39Z",
         "local_avg": 43.0,
@@ -503,6 +476,33 @@
       },
       {
         "ts": "2026-12-27T13:40:46Z",
+        "local_avg": 98.0,
+        "live_avg": 81.6,
+        "local_scores": {
+          "index.html": 100,
+          "index_en.html": 99,
+          "ai_store_builder/index.html": 99,
+          "Traffic/index.html": 99,
+          "12_IT_Products/index.html": 98,
+          "AI_Skills_And_Macro_Stabilization/index.html": 94,
+          "globalfilms/index.html": 96,
+          "agents_live/index.html": 99,
+          "Unity_Office_App_Installer.html": 98
+        },
+        "live_scores": {
+          "https://globalteampartners.github.io/virtual-office/": 100,
+          "https://globalteampartners.github.io/virtual-office/index_en.html": 99,
+          "https://globalteampartners.github.io/virtual-office/ai_store_builder/": 99,
+          "https://unityspirit.github.io/virtual-office/": 86,
+          "https://unityspirit.github.io/alberta-hub/": 100,
+          "https://globalplus.tech/": 0,
+          "https://unityspiritpartners.com/": 100,
+          "https://globalai-studio.onrender.com/": 69
+        },
+        "drifts": []
+      },
+      {
+        "ts": "2026-12-29T19:24:47Z",
         "local_avg": 98.0,
         "live_avg": 81.6,
         "local_scores": {
@@ -761,7 +761,7 @@
           "seo-dataforseo",
           "seo-drift"
         ],
-        "details": "Запускается ПЕРВЫМ при старте Windows и каждые 6ч. Последний цикл: 2026-12-27T13:42:00Z. Выполняет 47 on-page проверок, GEO/llms.txt, Schema, Sitemap и Drift."
+        "details": "Запускается ПЕРВЫМ при старте Windows и каждые 6ч. Последний цикл: 2026-12-29T19:25:57Z. Выполняет 47 on-page проверок, GEO/llms.txt, Schema, Sitemap и Drift."
       },
       {
         "id": "agent_cloud",
@@ -899,7 +899,7 @@
         "tier": 3,
         "kind": "agent",
         "status": "active",
-        "metric": "Паки: 2",
+        "metric": "Паки: 1",
         "skills": [
           "seo-content",
           "seo-geo",
@@ -1249,7 +1249,7 @@
   },
   "tasks": [
     {
-      "id": "seo-auto-1798378732",
+      "id": "seo-auto-1798572147",
       "source": "seo_autopilot",
       "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
       "url": "",
@@ -1265,10 +1265,32 @@
         "seo-sitemap"
       ],
       "result": "",
-      "updated_at": "2026-12-27T13:38:52Z",
+      "updated_at": "2026-12-29T19:22:27Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
+    },
+    {
+      "id": "seo-auto-1798378732",
+      "source": "seo_autopilot",
+      "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
+      "url": "",
+      "project": "SEO-Автопилот (35 скиллов)",
+      "status": "done",
+      "priority": "normal",
+      "agent_id": "agent_seo",
+      "skills": [
+        "seo-audit",
+        "seo-technical",
+        "cro",
+        "copywriting",
+        "seo-sitemap"
+      ],
+      "result": "Local Office SEO maintenance completed (0 updates)",
+      "updated_at": "2026-12-29T19:22:27Z",
+      "user_key": "vlaslav",
+      "user_label": "👑 Власлав (Штаб)",
+      "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
     },
     {
       "id": "seo-auto-1798356718",
@@ -1557,28 +1579,6 @@
       "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
     },
     {
-      "id": "seo-auto-1797645321",
-      "source": "seo_autopilot",
-      "title": "Scheduled startup SEO + GEO drift audit across Office & Brand domains",
-      "url": "",
-      "project": "SEO-Автопилот (35 скиллов)",
-      "status": "done",
-      "priority": "normal",
-      "agent_id": "agent_seo",
-      "skills": [
-        "seo-audit",
-        "seo-technical",
-        "cro",
-        "copywriting",
-        "seo-sitemap"
-      ],
-      "result": "Local Office SEO maintenance completed (0 updates)",
-      "updated_at": "2026-12-19T02:00:21Z",
-      "user_key": "vlaslav",
-      "user_label": "👑 Власлав (Штаб)",
-      "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
-    },
-    {
       "id": "domain:Virtual Office HQ (Primary RU)",
       "source": "seo_domain_health",
       "title": "Virtual Office HQ (Primary RU): SEO 100/100 (HTTP 200)",
@@ -1594,7 +1594,7 @@
         "copywriting"
       ],
       "result": "Оценка 100/100 · HTTP 200",
-      "updated_at": "2026-12-27T13:42:00Z",
+      "updated_at": "2026-12-29T19:25:57Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
@@ -1615,7 +1615,7 @@
         "copywriting"
       ],
       "result": "Оценка 99/100 · HTTP 200",
-      "updated_at": "2026-12-27T13:42:00Z",
+      "updated_at": "2026-12-29T19:25:57Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
@@ -1637,7 +1637,7 @@
         "seo-ecommerce"
       ],
       "result": "Оценка 99/100 · HTTP 200",
-      "updated_at": "2026-12-27T13:42:00Z",
+      "updated_at": "2026-12-29T19:25:57Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
@@ -1658,7 +1658,7 @@
         "copywriting"
       ],
       "result": "Оценка 86/100 · HTTP 200",
-      "updated_at": "2026-12-27T13:42:00Z",
+      "updated_at": "2026-12-29T19:25:57Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
@@ -1680,7 +1680,7 @@
         "seo-local"
       ],
       "result": "Оценка 100/100 · HTTP 200",
-      "updated_at": "2026-12-27T13:42:00Z",
+      "updated_at": "2026-12-29T19:25:57Z",
       "user_key": "alberta",
       "user_label": "💎 Альберта",
       "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
@@ -1701,7 +1701,7 @@
         "copywriting"
       ],
       "result": "SSL/HTTPS ошибка — требуется обновление сертификата",
-      "updated_at": "2026-12-27T13:42:00Z",
+      "updated_at": "2026-12-29T19:25:57Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -1722,7 +1722,7 @@
         "copywriting"
       ],
       "result": "Оценка 100/100 · HTTP 200",
-      "updated_at": "2026-12-27T13:42:00Z",
+      "updated_at": "2026-12-29T19:25:57Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Выполнено и учтено в системе знаний Офиса (скиллы: seo-audit, seo-technical, cro)."
@@ -1744,7 +1744,7 @@
         "semrush-competitor-gap"
       ],
       "result": "Оценка 69/100 · HTTP 200",
-      "updated_at": "2026-12-27T13:42:00Z",
+      "updated_at": "2026-12-29T19:25:57Z",
       "user_key": "vlaslav",
       "user_label": "👑 Власлав (Штаб)",
       "action_plan_ru": "Автопилот SEO применяет [seo-audit, seo-technical, cro] для роста индексации и органического трафика без бюджета на рекламу."
@@ -6343,34 +6343,10 @@
   ],
   "live_feed": [
     {
-      "ts": "2026-12-27T13:42:00Z",
+      "ts": "2026-12-29T19:25:57Z",
       "actor": "Claude SEO-Автопилот",
       "kind": "seo",
       "text": "Выполнен цикл (periodic_6h): локал 98.0/100, домены 81.6/100, задач: 1"
-    },
-    {
-      "ts": "2026-11-26T13:48:19.907276+00:00",
-      "actor": "Директор (Главный Штаб)",
-      "kind": "director",
-      "text": "Исполнен запрос (#122): Сделай бэкраунд на фоне синтаура Торонто и улучши качество фото людей на фото — контекст: Study this photo and tell how we can set up LLC and get 500000$\n\n[Вложение сохранено в Офи"
-    },
-    {
-      "ts": "2026-11-26T13:51:31.159779+00:00",
-      "actor": "Директор (Главный Штаб)",
-      "kind": "director",
-      "text": "Исполнен запрос (#122): Обработай фото сам и отправь сюда готовый вариант и не путай задачи!!! — контекст: Сделай бэкраунд на фоне синтаура Торонто и улучши качество фото людей на фото — контекст: Study t"
-    },
-    {
-      "ts": "2026-11-26T13:59:16.567743+00:00",
-      "actor": "Директор (Личный Офис: @mshlomon)",
-      "kind": "director",
-      "text": "Исполнен запрос (#124): PC@DESKTOP-4EMMQFV MINGW64 ~\n$ git config --global --get-regexp url\nurl.https://[СКРЫТЫЙ_GITHUB_TOKEN]@github.com/.insteadof https://github.com/"
-    },
-    {
-      "ts": "2026-11-26T14:04:11.218922+00:00",
-      "actor": "Директор (Главный Штаб)",
-      "kind": "director",
-      "text": "Исполнен запрос (#125): https://www.facebook.com/share/v/1C2KGFxLE1/"
     },
     {
       "ts": "2026-11-26T14:11:24.940121+00:00",
@@ -6407,6 +6383,30 @@
       "actor": "Директор (Личный Офис: @mshlomon)",
       "kind": "director",
       "text": "Исполнен запрос (#126): Сделай всё без моего участия — контекст: Хватит мозги мне ебать! изучи репы, которые я тебе сказал"
+    },
+    {
+      "ts": "2026-11-26T14:17:52.688904+00:00",
+      "actor": "Директор (Личный Офис: @mshlomon)",
+      "kind": "director",
+      "text": "Исполнен запрос (#126): нет петушара - я тебе разрешал трогать только определённые репы- ими и занимайся.\nтак что, блядь, ты  в них нашёл? — контекст: Сделай всё без моего участия — контекст: Хватит мозги"
+    },
+    {
+      "ts": "2026-11-26T14:58:14.315546+00:00",
+      "actor": "Директор (Alberta)",
+      "kind": "director",
+      "text": "Исполнен запрос (#126): Оно уже для тестов развёрнуто на render. От render api ключ я тебе тоже дал. Проверь это всё. И создай админку этого проекта для Альберты. Админка должна иметь возможность монитори"
+    },
+    {
+      "ts": "2026-11-26T15:06:29.194615+00:00",
+      "actor": "Директор (Alberta)",
+      "kind": "director",
+      "text": "Исполнен запрос (#126): Сделай эту админку отдельно на github pages — контекст: Оно уже для тестов развёрнуто на render. От render api ключ я тебе тоже дал. Проверь это всё. И создай админку этого проекта"
+    },
+    {
+      "ts": "2026-11-26T15:26:45.199159+00:00",
+      "actor": "Директор (Главный Штаб)",
+      "kind": "director",
+      "text": "Исполнен запрос (#125): CMD: TIM: [Тим] https://www.facebook.com/share/v/1C2KGFxLE1/ | PROJ: Главный Штаб\n\nОтправлено @unityspiritpartners через бота (Директор: Тим):\n\nhttps://www.facebook.com/share/v/1C2"
     }
   ],
   "fetch_errors": [
