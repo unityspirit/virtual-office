@@ -9,100 +9,16 @@
     "active_tier": "argon+carbon+hydrogen",
     "llm_ready": true,
     "local_daemon_online": true,
-    "last_cycle_iso": "2026-12-30T14:52:59.489831+00:00",
-    "cycle_count": 299,
-    "memory_facts_count": 333,
-    "studied_urls_count": 299
+    "last_cycle_iso": "2026-12-30T15:09:11.409747+00:00",
+    "cycle_count": 300,
+    "memory_facts_count": 334,
+    "studied_urls_count": 300
   },
   "memory": {
     "version": "35.0",
-    "updated_at": "2026-12-29T19:22:32Z",
-    "cycle_count": 20,
+    "updated_at": "2026-12-30T15:00:34Z",
+    "cycle_count": 21,
     "learned_facts": [
-      {
-        "topic": "Futurepedia AI Category: Presentations ( 32 )",
-        "insight": "Curated AI Tools Stack",
-        "source": "https://www.futurepedia.io/ai-tools/presentations",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Futurepedia AI Category: Show all AI Productivity Tools ( 583 )",
-        "insight": "Curated AI Tools Stack",
-        "source": "https://www.futurepedia.io/ai-tools/productivity",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Futurepedia AI Category: Video Enhancer ( 16 )",
-        "insight": "Curated AI Tools Stack",
-        "source": "https://www.futurepedia.io/ai-tools/video-enhancer",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Futurepedia AI Category: Video Editing ( 97 )",
-        "insight": "Curated AI Tools Stack",
-        "source": "https://www.futurepedia.io/ai-tools/video-editing",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "TinyASR by Telegram",
-        "insight": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link",
-        "source": "https://www.producthunt.com/products/telegram-messenger",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Claude Saved Logins",
-        "insight": "Let Claude sign in to websites and keep working for you Discussion | Link",
-        "source": "https://www.producthunt.com/products/claude",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Cloudy",
-        "insight": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link",
-        "source": "https://www.producthunt.com/products/cloudy-7",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Vessel",
-        "insight": "The fastest React framework Discussion | Link",
-        "source": "https://www.producthunt.com/products/vessel-10",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Mito Upload Your Existing Labs",
-        "insight": "Upload your last labs, get a cheaper retest plan Discussion | Link",
-        "source": "https://www.producthunt.com/products/mito-health",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Step Code",
-        "insight": "StepFun’s coding agent for long-running tasks Discussion | Link",
-        "source": "https://www.producthunt.com/products/step-3-5-flash",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Trinkets",
-        "insight": "Tiny animated SVG illustrations Discussion | Link",
-        "source": "https://www.producthunt.com/products/trinkets",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
-        "insight": "Article URL: https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability Comments URL: https://news.ycombinator.com/item?id=51108219 Points: 7 # Comments: 0",
-        "source": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
-        "insight": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 77 # Comments: 37",
-        "source": "https://osano.ai/words/anthropic-is-evil",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "TSMC is looking to raise prices by 5% to 10% next year",
-        "insight": "Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/ Comments URL: https://news.ycombinator.com/item?id=51106320 Points: 53 # Comments: 9",
-        "source": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
-        "ts": "2026-12-29"
-      },
       {
         "topic": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
         "insight": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 19 # Comments: 0",
@@ -168,6 +84,90 @@
         "insight": "Higgsfield Arena adds Code to Video (LLM): a blind ranking of language models by videos they make with code, across three subcategories. Sign in to vote.",
         "source": "https://higgsfield.ai/creator-hub/changelog#arena-code-to-video-llm",
         "ts": "2026-12-29"
+      },
+      {
+        "topic": "Grading our 2026 AI predictions",
+        "insight": "The Rundown AI",
+        "source": "https://www.therundown.ai/",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "7 tech stories that shaped 2026",
+        "insight": "The Rundown AI",
+        "source": "https://www.therundown.ai/",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "5 hours ago 😺 Someone stole Gemini code for Christmas Plus, an anonymous GitHub account may have cracked one of math’s b",
+        "insight": "The Neuron",
+        "source": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "Dec 29, 2026 😺 Claude was quietly checking your computer Plus, OpenAI burned through $13.5 billion, and it's time to aud",
+        "insight": "The Neuron",
+        "source": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "Futurepedia AI Category: Personal Assistant ( 103 )",
+        "insight": "Curated AI Tools Stack",
+        "source": "https://www.futurepedia.io/ai-tools/personal-assistant",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "Futurepedia AI Category: Research ( 326 )",
+        "insight": "Curated AI Tools Stack",
+        "source": "https://www.futurepedia.io/ai-tools/research-assistant",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "Futurepedia AI Category: Show all AI Productivity Tools ( 581 )",
+        "insight": "Curated AI Tools Stack",
+        "source": "https://www.futurepedia.io/ai-tools/productivity",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "Bloodmotion",
+        "insight": "Open-source software to turn HTML to video without a browser Discussion | Link",
+        "source": "https://www.producthunt.com/products/bloodmotion",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "Dingbat",
+        "insight": "A free Mac widget that tells you which app just dinged Discussion | Link",
+        "source": "https://www.producthunt.com/products/dingbat",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "Left on README",
+        "insight": "See how you treat your coding agents, and what they cost Discussion | Link",
+        "source": "https://www.producthunt.com/products/left-on-readme",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "Tesser",
+        "insight": "A cloud machine for every coding agent and worktree Discussion | Link",
+        "source": "https://www.producthunt.com/products/tesser-2",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "workflou",
+        "insight": "AI wrote your app. Now see how it works. Discussion | Link",
+        "source": "https://www.producthunt.com/products/workflou",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "AI USB Hub",
+        "insight": "Let your AI agent reboot one USB device at a time Discussion | Link",
+        "source": "https://www.producthunt.com/products/ai-usb-hub",
+        "ts": "2026-12-30"
+      },
+      {
+        "topic": "Remote for Aware Sessions",
+        "insight": "Share a live coding agent session with a link Discussion | Link",
+        "source": "https://www.producthunt.com/products/aware-10",
+        "ts": "2026-12-30"
       },
       {
         "topic": "[Главный Штаб] <iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/cKiE3TNNPxY?si=hHOnKn0",
@@ -261,19 +261,6 @@
       }
     ],
     "studied_urls": [
-      "https://www.therundown.ai/",
-      "https://www.therundown.ai/",
-      "https://www.therundown.ai/",
-      "https://www.therundown.ai/",
-      "https://www.therundown.ai/",
-      "https://www.therundown.ai/",
-      "https://www.theneurondaily.com/p/8-tech-giants-want-new-encryption",
-      "https://www.theneurondaily.com/p/google-s-free-ai-predicts-cell-reactions",
-      "https://www.theneurondaily.com/p/anthropic-and-openai-want-ai-speed-limits",
-      "https://www.theneurondaily.com/p/got-ai-time-left-try-an-unsolved-problem",
-      "https://www.theneurondaily.com/p/schools-are-hiding-google-s-ai-search-answers",
-      "https://www.theneurondaily.com/p/november-27-friday",
-      "https://www.producthunt.com/products/meta",
       "https://www.producthunt.com/products/clipzo",
       "https://www.producthunt.com/products/lambdatest",
       "https://www.producthunt.com/products/athletedata-mcp",
@@ -559,7 +546,21 @@
       "https://higgsfield.ai/creator-hub/changelog#sound-effects-skill",
       "https://higgsfield.ai/creator-hub/changelog#flux-3-upscaler-60-seconds",
       "https://higgsfield.ai/creator-hub/changelog#claude-opus-5-6-sonnet-5-6",
-      "https://higgsfield.ai/creator-hub/changelog#arena-code-to-video-llm"
+      "https://higgsfield.ai/creator-hub/changelog#arena-code-to-video-llm",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas",
+      "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check",
+      "https://www.futurepedia.io/ai-tools/personal-assistant",
+      "https://www.futurepedia.io/ai-tools/research-assistant",
+      "https://www.futurepedia.io/ai-tools/productivity",
+      "https://www.producthunt.com/products/bloodmotion",
+      "https://www.producthunt.com/products/dingbat",
+      "https://www.producthunt.com/products/left-on-readme",
+      "https://www.producthunt.com/products/tesser-2",
+      "https://www.producthunt.com/products/workflou",
+      "https://www.producthunt.com/products/ai-usb-hub",
+      "https://www.producthunt.com/products/aware-10"
     ],
     "failed_urls": {},
     "projects": {}
@@ -567,8 +568,8 @@
   "heartbeat": {
     "version": "35.0",
     "pid": 25056,
-    "ts": 1798642379.4898317,
-    "iso": "2026-12-30T14:52:59.489831+00:00",
+    "ts": 1798643351.4097471,
+    "iso": "2026-12-30T15:09:11.409747+00:00",
     "tg_offset": 129582949,
     "status": "online"
   },
