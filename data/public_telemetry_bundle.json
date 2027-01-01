@@ -9,112 +9,16 @@
     "active_tier": "argon+carbon+hydrogen",
     "llm_ready": true,
     "local_daemon_online": true,
-    "last_cycle_iso": "2027-01-01T14:58:15.528461+00:00",
+    "last_cycle_iso": "2027-01-01T15:14:05.967521+00:00",
     "cycle_count": 300,
     "memory_facts_count": 334,
     "studied_urls_count": 300
   },
   "memory": {
     "version": "35.0",
-    "updated_at": "2027-01-01T04:02:00Z",
-    "cycle_count": 22,
+    "updated_at": "2027-01-01T15:00:31Z",
+    "cycle_count": 23,
     "learned_facts": [
-      {
-        "topic": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "insight": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 19 # Comments: 0",
-        "source": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Building language models from scratch [video]",
-        "insight": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 121 # Comments: 13",
-        "source": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-        "insight": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 272 # Comments: 71",
-        "source": "https://github.com/simeronAI/marlin",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Be careful, you cannot trust vibe coded projects even if they are open source",
-        "insight": "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html Comments URL: https://news.ycombinator.com/item?id=51104927 Points: 191 # Comments: 146",
-        "source": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Higgsfield Genkai",
-        "insight": "Higgsfield Genkai converts a regular video into anime with impact frames, speed lines, and fast cuts. Output up to 44 seconds, at 480p or 1080p.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#genkai",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Higgsfield MCP 3.0",
-        "insight": "Higgsfield MCP 3.0 for Claude and ChatGPT adds video editing in the chat, 3D models, music up to 10 minutes, image layers, and shared memory.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#mcp-3-0",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Arena Zero Contest",
-        "insight": "Arena Zero Contest on Higgsfield: make a 5 to 15 minute episode in the world of the series for a $50,000 Grand Prix. Submissions close January 6, 2027.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#arena-zero-contest",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Sound Effects",
-        "insight": "Sound Effects, a Higgsfield skill for Supercomputer and MCP, adds synced ambience and action sounds to a finished video and lists them with timestamps.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#sound-effects-skill",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "FLUX.3 Upscaler now handles clips up to 60 seconds",
-        "insight": "FLUX.3 Upscaler on Higgsfield now handles videos up to 60 seconds, keeps the source frame rate up to 30 fps, and upscales up to 5x, from 480p to 4K.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#flux-3-upscaler-60-seconds",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Claude Opus 5.6 and Claude Sonnet 5.6",
-        "insight": "Claude Opus 5.6 and Claude Sonnet 5.6 from Anthropic are now in Higgsfield Supercomputer: Opus for complex code and design, Sonnet for everyday tasks.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#claude-opus-5-6-sonnet-5-6",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Higgsfield Arena adds a Code to Video (LLM) category",
-        "insight": "Higgsfield Arena adds Code to Video (LLM): a blind ranking of language models by videos they make with code, across three subcategories. Sign in to vote.",
-        "source": "https://higgsfield.ai/creator-hub/changelog#arena-code-to-video-llm",
-        "ts": "2026-12-29"
-      },
-      {
-        "topic": "Grading our 2026 AI predictions",
-        "insight": "The Rundown AI",
-        "source": "https://www.therundown.ai/",
-        "ts": "2026-12-30"
-      },
-      {
-        "topic": "7 tech stories that shaped 2026",
-        "insight": "The Rundown AI",
-        "source": "https://www.therundown.ai/",
-        "ts": "2026-12-30"
-      },
-      {
-        "topic": "5 hours ago 😺 Someone stole Gemini code for Christmas Plus, an anonymous GitHub account may have cracked one of math’s b",
-        "insight": "The Neuron",
-        "source": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas",
-        "ts": "2026-12-30"
-      },
-      {
-        "topic": "Dec 29, 2026 😺 Claude was quietly checking your computer Plus, OpenAI burned through $13.5 billion, and it's time to aud",
-        "insight": "The Neuron",
-        "source": "https://www.theneurondaily.com/p/claude-desktop-umber-finch-device-check",
-        "ts": "2026-12-30"
-      },
-      {
-        "topic": "Futurepedia AI Category: Personal Assistant ( 103 )",
-        "insight": "Curated AI Tools Stack",
-        "source": "https://www.futurepedia.io/ai-tools/personal-assistant",
-        "ts": "2026-12-30"
-      },
       {
         "topic": "Futurepedia AI Category: Research ( 326 )",
         "insight": "Curated AI Tools Stack",
@@ -168,6 +72,102 @@
         "insight": "Share a live coding agent session with a link Discussion | Link",
         "source": "https://www.producthunt.com/products/aware-10",
         "ts": "2026-12-30"
+      },
+      {
+        "topic": "Latest Newsletters",
+        "insight": "The Rundown AI",
+        "source": "https://www.therundown.ai/",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "The Rundown’s 2027 AI predictions",
+        "insight": "The Rundown AI",
+        "source": "https://www.therundown.ai/",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Robotics' wild 2026, in 7 stories",
+        "insight": "The Rundown AI",
+        "source": "https://www.therundown.ai/",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "The Rundown's 2026 year in review",
+        "insight": "The Rundown AI",
+        "source": "https://www.therundown.ai/",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "5 hours ago 😺 My AI predictions for 2027 Why personal AI agents will take off, which apps you might cancel and what your",
+        "insight": "The Neuron",
+        "source": "https://www.theneurondaily.com/p/my-ai-predictions-for-2027",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Dec 31, 2026 😺 Did Claude teach Grok to code? Here’s what Musk says",
+        "insight": "The Neuron",
+        "source": "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Dec 30, 2026 😺 Someone stole Gemini code for Christmas Plus, an anonymous GitHub account may have cracked one of math’s ",
+        "insight": "The Neuron",
+        "source": "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Futurepedia AI Category: Translator ( 80 )",
+        "insight": "Curated AI Tools Stack",
+        "source": "https://www.futurepedia.io/ai-tools/translators",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Claude Live Translation",
+        "insight": "Turn one phone into a two-way voice translator Discussion | Link",
+        "source": "https://www.producthunt.com/products/claude",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Skope",
+        "insight": "Give your AI agent taste in design Discussion | Link",
+        "source": "https://www.producthunt.com/products/skope-4",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "meadow",
+        "insight": "a computer in a link to build small apps & share them Discussion | Link",
+        "source": "https://www.producthunt.com/products/meadow-4",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Audial Audio to MIDI",
+        "insight": "Turn any stem into MIDI. 94% of drum notes right. Discussion | Link",
+        "source": "https://www.producthunt.com/products/audialmusic-ai",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Spotyum",
+        "insight": "See food in a video? Get its name, then order or cook it Discussion | Link",
+        "source": "https://www.producthunt.com/products/spotyum",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Autumn",
+        "insight": "Open-source Skydive alternative: control Windows by voice Discussion | Link",
+        "source": "https://www.producthunt.com/products/autumn-5",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Grumbo",
+        "insight": "A goblin that forces you back to work when your agent’s done Discussion | Link",
+        "source": "https://www.producthunt.com/products/grumbo",
+        "ts": "2027-01-01"
+      },
+      {
+        "topic": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "insight": "Hugging Face Blog",
+        "source": "https://huggingface.co/blog/agentic-resource-discovery",
+        "ts": "2027-01-01"
       },
       {
         "topic": "[Главный Штаб] <iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/cKiE3TNNPxY?si=hHOnKn0",
@@ -261,22 +261,6 @@
       }
     ],
     "studied_urls": [
-      "https://www.producthunt.com/products/clipzo",
-      "https://www.producthunt.com/products/lambdatest",
-      "https://www.producthunt.com/products/athletedata-mcp",
-      "https://www.producthunt.com/products/createos",
-      "https://www.producthunt.com/products/hicreator",
-      "https://www.producthunt.com/products/voxfusion",
-      "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "https://huggingface.co/blog/allenai/molmoweb2",
-      "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "https://huggingface.co/blog/voice-code-bench",
-      "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "https://www.grilled.media/feed-a-bee/",
-      "https://github.com/giovantenne/nixorium",
-      "https://formalverification.fail/",
       "https://ai-killchain.airwars.org",
       "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
       "https://www.producthunt.com/products/dockito",
@@ -560,7 +544,23 @@
       "https://www.producthunt.com/products/tesser-2",
       "https://www.producthunt.com/products/workflou",
       "https://www.producthunt.com/products/ai-usb-hub",
-      "https://www.producthunt.com/products/aware-10"
+      "https://www.producthunt.com/products/aware-10",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.therundown.ai/",
+      "https://www.theneurondaily.com/p/my-ai-predictions-for-2027",
+      "https://www.theneurondaily.com/p/did-claude-teach-grok-to-code-here-s-what-musk-says",
+      "https://www.theneurondaily.com/p/someone-stole-gemini-code-for-christmas",
+      "https://www.futurepedia.io/ai-tools/translators",
+      "https://www.producthunt.com/products/claude",
+      "https://www.producthunt.com/products/skope-4",
+      "https://www.producthunt.com/products/meadow-4",
+      "https://www.producthunt.com/products/audialmusic-ai",
+      "https://www.producthunt.com/products/spotyum",
+      "https://www.producthunt.com/products/autumn-5",
+      "https://www.producthunt.com/products/grumbo",
+      "https://huggingface.co/blog/agentic-resource-discovery"
     ],
     "failed_urls": {},
     "projects": {}
@@ -568,8 +568,8 @@
   "heartbeat": {
     "version": "35.0",
     "pid": 31088,
-    "ts": 1798815495.528461,
-    "iso": "2027-01-01T14:58:15.528461+00:00",
+    "ts": 1798816445.967522,
+    "iso": "2027-01-01T15:14:05.967521+00:00",
     "tg_offset": 129582966,
     "status": "online"
   },
