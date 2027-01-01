@@ -1,6 +1,6 @@
 {
   "version": "25.5",
-  "updated_at": "2027-01-01T08:06:45Z",
+  "updated_at": "2027-01-01T14:10:34Z",
   "public_key_spki_b64": "",
   "family9": {
     "configured": false
@@ -230,7 +230,7 @@
       "gta_completed": true,
       "created_at": "2027-01-01T08:05:59.427552+00:00",
       "approved_at": "2027-01-01T08:05:59.427552+00:00",
-      "owner_action_stamp": "anfisa-onb-1798790759"
+      "owner_action_stamp": "tg-bot-pwd-1798791349"
     }
   ]
 }
